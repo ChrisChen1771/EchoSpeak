@@ -1,5 +1,9 @@
 # EchoSpeak demo model
 
+## Dataset
+
+[Download the EchoSpeak dataset from Google Drive](https://drive.google.com/file/d/19_kD2ZaRv3kCTexc1-a9NBfvhtZvryej/view?usp=sharing).
+
 Classify **BACK, BANANA, GO, STOP, REST, CHEWING, YAWNING, TALKING** on a three-second trial from the EchoSpeak Recording Kit. The default returns the most likely label. The automatic-action gate can also withhold a low-confidence word.
 
 [Accuracy and confusion matrices](REPORT.md) · [Previous test matrix](test-confusion.png) · [Development matrix](dev-confusion.png)
