@@ -1,0 +1,17 @@
+{
+  "family": "both",
+  "pool": "probs",
+  "n_views": 5,
+  "alone": {
+    "objective": 0.5796875,
+    "words": 0.5642857142857143,
+    "overall": 0.6276785714285714,
+    "activities": 0.6910714285714286
+  },
+  "blend": {
+    "objective": 0.583984375,
+    "words": 0.5714285714285714,
+    "overall": 0.6294642857142857,
+    "activities": 0.6875
+  }
+}

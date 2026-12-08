@@ -1,0 +1,47 @@
+{
+  "version": "echo8-followup-2026-11-21-a",
+  "weights": {
+    "previous": 0.5,
+    "neural": 0.25,
+    "multiview": 0.25
+  },
+  "labels": [
+    "BACK",
+    "BANANA",
+    "GO",
+    "STOP",
+    "REST",
+    "CHEWING",
+    "YAWNING",
+    "TALKING"
+  ],
+  "threshold": 0.84,
+  "previous_threshold": 0.84,
+  "enrollment": [
+    0.6,
+    0.65,
+    1.0
+  ],
+  "neural": {
+    "a40": 0.3333333333333333,
+    "b40": 0.3333333333333333,
+    "c40": 0.3333333333333333
+  },
+  "multiview": {
+    "family": "both",
+    "pool": "probs",
+    "n_views": 5,
+    "alone": {
+      "objective": 0.5796875,
+      "words": 0.5642857142857143,
+      "overall": 0.6276785714285714,
+      "activities": 0.6910714285714286
+    },
+    "blend": {
+      "objective": 0.583984375,
+      "words": 0.5714285714285714,
+      "overall": 0.6294642857142857,
+      "activities": 0.6875
+    }
+  }
+}

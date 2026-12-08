@@ -1,0 +1,123 @@
+{
+  "primary": "Mean across speakers of the mean of word and overall accuracy in a fixed 75% previous + 25% candidate blend. Ties favor a smaller number of members then standalone score.",
+  "winner": "attention40_three_seed",
+  "weights": {
+    "a40": 0.3333333333333333,
+    "b40": 0.3333333333333333,
+    "c40": 0.3333333333333333
+  },
+  "results": {
+    "attention16": {
+      "alone": {
+        "overall_correct": 638,
+        "word_correct": 274,
+        "speaker_word": 0.4703125,
+        "speaker_overall": 0.55390625,
+        "score": 0.5121093750000001
+      },
+      "blend": {
+        "overall_correct": 709,
+        "word_correct": 322,
+        "speaker_word": 0.5546875,
+        "speaker_overall": 0.6140625,
+        "score": 0.584375
+      }
+    },
+    "attention40": {
+      "alone": {
+        "overall_correct": 649,
+        "word_correct": 288,
+        "speaker_word": 0.48749999999999993,
+        "speaker_overall": 0.5609375,
+        "score": 0.52421875
+      },
+      "blend": {
+        "overall_correct": 715,
+        "word_correct": 321,
+        "speaker_word": 0.5531250000000001,
+        "speaker_overall": 0.6171875,
+        "score": 0.58515625
+      }
+    },
+    "attention80": {
+      "alone": {
+        "overall_correct": 657,
+        "word_correct": 299,
+        "speaker_word": 0.5109375,
+        "speaker_overall": 0.5687500000000001,
+        "score": 0.5398437500000001
+      },
+      "blend": {
+        "overall_correct": 721,
+        "word_correct": 324,
+        "speaker_word": 0.55625,
+        "speaker_overall": 0.62265625,
+        "score": 0.589453125
+      }
+    },
+    "metric": {
+      "alone": {
+        "overall_correct": 683,
+        "word_correct": 306,
+        "speaker_word": 0.5203125000000001,
+        "speaker_overall": 0.5890625,
+        "score": 0.5546875
+      },
+      "blend": {
+        "overall_correct": 710,
+        "word_correct": 319,
+        "speaker_word": 0.5515625,
+        "speaker_overall": 0.615625,
+        "score": 0.5835937499999999
+      }
+    },
+    "attention40_three_seed": {
+      "alone": {
+        "overall_correct": 675,
+        "word_correct": 304,
+        "speaker_word": 0.5125,
+        "speaker_overall": 0.58125,
+        "score": 0.546875
+      },
+      "blend": {
+        "overall_correct": 726,
+        "word_correct": 332,
+        "speaker_word": 0.5734375,
+        "speaker_overall": 0.628125,
+        "score": 0.60078125
+      }
+    },
+    "attention40_metric": {
+      "alone": {
+        "overall_correct": 703,
+        "word_correct": 314,
+        "speaker_word": 0.5359375,
+        "speaker_overall": 0.60625,
+        "score": 0.57109375
+      },
+      "blend": {
+        "overall_correct": 722,
+        "word_correct": 328,
+        "speaker_word": 0.565625,
+        "speaker_overall": 0.6234375,
+        "score": 0.59453125
+      }
+    },
+    "attention40_three_seed_metric": {
+      "alone": {
+        "overall_correct": 716,
+        "word_correct": 326,
+        "speaker_word": 0.553125,
+        "speaker_overall": 0.61484375,
+        "score": 0.583984375
+      },
+      "blend": {
+        "overall_correct": 722,
+        "word_correct": 328,
+        "speaker_word": 0.5671875,
+        "speaker_overall": 0.625,
+        "score": 0.59609375
+      }
+    }
+  }
+}

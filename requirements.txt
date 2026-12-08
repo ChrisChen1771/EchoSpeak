@@ -1,0 +1,9 @@
+# Trained and tested on CPython 3.12.15 on Apple silicon.
+numpy==2.2.6
+scipy==1.18.1
+torch==2.11.0
+scikit-learn==1.9.1
+joblib==1.6.0
+PyYAML==6.0.3
+threadpoolctl==3.8.0
+matplotlib==3.11.2

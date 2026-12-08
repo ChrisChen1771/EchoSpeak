@@ -1,0 +1,25 @@
+{
+  "test_users": [
+    "carl",
+    "friendone",
+    "yang"
+  ],
+  "validation_users": [
+    [
+      "richard",
+      "yixuan"
+    ],
+    [
+      "jacob",
+      "jerry"
+    ],
+    [
+      "fiona",
+      "harry"
+    ],
+    [
+      "chris",
+      "claire"
+    ]
+  ]
+}

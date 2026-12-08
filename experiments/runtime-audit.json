@@ -1,0 +1,153 @@
+{
+  "wavs": [
+    {
+      "manifest_index": 0,
+      "max_abs": 1.8264803955392317e-07,
+      "top_agrees": true
+    },
+    {
+      "manifest_index": 5,
+      "max_abs": 3.029166437407138e-07,
+      "top_agrees": true
+    },
+    {
+      "manifest_index": 10,
+      "max_abs": 2.7335147623208655e-07,
+      "top_agrees": true
+    },
+    {
+      "manifest_index": 15,
+      "max_abs": 3.094400695680122e-07,
+      "top_agrees": true
+    },
+    {
+      "manifest_index": 25,
+      "max_abs": 3.395154332674899e-07,
+      "top_agrees": true
+    },
+    {
+      "manifest_index": 30,
+      "max_abs": 6.66643395430544e-07,
+      "top_agrees": true
+    },
+    {
+      "manifest_index": 45,
+      "max_abs": 4.998301174063968e-07,
+      "top_agrees": true
+    },
+    {
+      "manifest_index": 50,
+      "max_abs": 2.0603572592481356e-07,
+      "top_agrees": true
+    },
+    {
+      "manifest_index": 55,
+      "max_abs": 1.8413061575461853e-07,
+      "top_agrees": true
+    },
+    {
+      "manifest_index": 924,
+      "max_abs": 8.963289616081838e-07,
+      "top_agrees": true
+    },
+    {
+      "manifest_index": 929,
+      "max_abs": 3.356700297163506e-07,
+      "top_agrees": true
+    },
+    {
+      "manifest_index": 939,
+      "max_abs": 5.084580297909369e-07,
+      "top_agrees": true
+    },
+    {
+      "manifest_index": 944,
+      "max_abs": 8.353335508859416e-07,
+      "top_agrees": true
+    },
+    {
+      "manifest_index": 949,
+      "max_abs": 3.2028013174922876e-07,
+      "top_agrees": true
+    },
+    {
+      "manifest_index": 954,
+      "max_abs": 7.712711543317319e-07,
+      "top_agrees": true
+    },
+    {
+      "manifest_index": 959,
+      "max_abs": 1.6600358644647262e-07,
+      "top_agrees": true
+    },
+    {
+      "manifest_index": 969,
+      "max_abs": 4.471336600142539e-07,
+      "top_agrees": true
+    },
+    {
+      "manifest_index": 979,
+      "max_abs": 6.779617796603965e-07,
+      "top_agrees": true
+    },
+    {
+      "manifest_index": 1980,
+      "max_abs": 5.899861611341484e-07,
+      "top_agrees": true
+    },
+    {
+      "manifest_index": 1985,
+      "max_abs": 1.4254760076493067e-07,
+      "top_agrees": true
+    },
+    {
+      "manifest_index": 1990,
+      "max_abs": 1.854990228089548e-07,
+      "top_agrees": true
+    },
+    {
+      "manifest_index": 1995,
+      "max_abs": 2.1990160664620007e-07,
+      "top_agrees": true
+    },
+    {
+      "manifest_index": 2000,
+      "max_abs": 2.1091054558386446e-07,
+      "top_agrees": true
+    },
+    {
+      "manifest_index": 2005,
+      "max_abs": 1.487387015913777e-07,
+      "top_agrees": true
+    },
+    {
+      "manifest_index": 2010,
+      "max_abs": 3.3839416180292403e-07,
+      "top_agrees": true
+    },
+    {
+      "manifest_index": 2020,
+      "max_abs": 7.036981463093284e-07,
+      "top_agrees": true
+    },
+    {
+      "manifest_index": 2025,
+      "max_abs": 2.818145419247742e-07,
+      "top_agrees": true
+    }
+  ],
+  "local_single_window_ms": [
+    71.23074983246624,
+    71.12812506966293,
+    79.76695895195007,
+    77.74837501347065,
+    79.7892501577735,
+    80.52504202350974,
+    79.64841602370143,
+    79.50054202228785,
+    81.46108407527208
+  ],
+  "profile_session": "carl/S1",
+  "profile_wavs": 9,
+  "profile_max_difference": 9.451925254144733e-07
+}

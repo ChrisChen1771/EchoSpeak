@@ -1,0 +1,14 @@
+split,participant,words_total,previous_words,selected_words,activities_total,previous_activities,selected_activities,all_total,previous_all,selected_all,newly_correct,newly_incorrect
+dev,pooled,560,320,335,560,385,394,1120,705,729,56,32
+dev,chris,80,64,65,80,56,59,160,120,124,7,3
+dev,claire,80,46,46,80,60,61,160,106,107,6,5
+dev,fiona,40,9,9,40,21,24,80,30,33,3,0
+dev,harry,40,24,26,40,26,19,80,50,45,3,8
+dev,jacob,80,53,58,80,51,57,160,104,115,12,1
+dev,jerry,80,45,49,80,55,59,160,100,108,11,3
+dev,richard,80,24,20,80,46,44,160,70,64,4,10
+dev,yixuan,80,55,62,80,70,71,160,125,133,10,2
+test,pooled,160,87,85,160,119,124,320,206,209,15,12
+test,carl,80,48,46,80,63,68,160,111,114,10,7
+test,friendone,40,26,24,40,33,33,80,59,57,1,3
+test,yang,40,13,15,40,23,23,80,36,38,4,2

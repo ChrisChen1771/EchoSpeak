@@ -1,0 +1,4468 @@
+{
+  "families": [
+    "previous",
+    "margin",
+    "carrier",
+    "elastic",
+    "neural",
+    "pretrain",
+    "multiview"
+  ],
+  "selected": {
+    "weights": [
+      0.5,
+      0.0,
+      0.0,
+      0.0,
+      0.25,
+      0.0,
+      0.25
+    ],
+    "criterion": 0.604296875,
+    "person_words": 0.578125,
+    "person_overall": 0.63046875,
+    "words": 335,
+    "overall": 729,
+    "activities": 394,
+    "n_words": 560,
+    "n_all": 1120,
+    "allowed": true
+  },
+  "threshold": 0.84,
+  "individual": {
+    "previous": {
+      "criterion": 0.5824218750000001,
+      "person_words": 0.5515625000000001,
+      "person_overall": 0.61328125,
+      "words": 320,
+      "overall": 705,
+      "activities": 385,
+      "n_words": 560,
+      "n_all": 1120
+    },
+    "margin": {
+      "criterion": 0.555859375,
+      "person_words": 0.540625,
+      "person_overall": 0.57109375,
+      "words": 310,
+      "overall": 654,
+      "activities": 344,
+      "n_words": 560,
+      "n_all": 1120
+    },
+    "carrier": {
+      "criterion": 0.519140625,
+      "person_words": 0.4734375,
+      "person_overall": 0.56484375,
+      "words": 277,
+      "overall": 652,
+      "activities": 375,
+      "n_words": 560,
+      "n_all": 1120
+    },
+    "elastic": {
+      "criterion": 0.474609375,
+      "person_words": 0.421875,
+      "person_overall": 0.52734375,
+      "words": 243,
+      "overall": 602,
+      "activities": 359,
+      "n_words": 560,
+      "n_all": 1120
+    },
+    "neural": {
+      "criterion": 0.546875,
+      "person_words": 0.5125,
+      "person_overall": 0.58125,
+      "words": 304,
+      "overall": 675,
+      "activities": 371,
+      "n_words": 560,
+      "n_all": 1120
+    },
+    "pretrain": {
+      "criterion": 0.528515625,
+      "person_words": 0.5078125,
+      "person_overall": 0.54921875,
+      "words": 291,
+      "overall": 631,
+      "activities": 340,
+      "n_words": 560,
+      "n_all": 1120
+    },
+    "multiview": {
+      "criterion": 0.5796875,
+      "person_words": 0.546875,
+      "person_overall": 0.6125,
+      "words": 316,
+      "overall": 703,
+      "activities": 387,
+      "n_words": 560,
+      "n_all": 1120
+    }
+  },
+  "candidates": [
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "criterion": 0.5796875,
+      "person_words": 0.546875,
+      "person_overall": 0.6125,
+      "words": 316,
+      "overall": 703,
+      "activities": 387,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.25,
+        0.75
+      ],
+      "criterion": 0.590625,
+      "person_words": 0.5625,
+      "person_overall": 0.6187499999999999,
+      "words": 324,
+      "overall": 711,
+      "activities": 387,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": true
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.5,
+        0.5
+      ],
+      "criterion": 0.56875,
+      "person_words": 0.546875,
+      "person_overall": 0.590625,
+      "words": 314,
+      "overall": 677,
+      "activities": 363,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.75,
+        0.25
+      ],
+      "criterion": 0.553515625,
+      "person_words": 0.5343749999999999,
+      "person_overall": 0.5726562500000001,
+      "words": 305,
+      "overall": 655,
+      "activities": 350,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "criterion": 0.528515625,
+      "person_words": 0.5078125,
+      "person_overall": 0.54921875,
+      "words": 291,
+      "overall": 631,
+      "activities": 340,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.25,
+        0.0,
+        0.75
+      ],
+      "criterion": 0.5972656249999999,
+      "person_words": 0.5671875,
+      "person_overall": 0.62734375,
+      "words": 330,
+      "overall": 725,
+      "activities": 395,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": true
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.25,
+        0.25,
+        0.5
+      ],
+      "criterion": 0.591015625,
+      "person_words": 0.565625,
+      "person_overall": 0.61640625,
+      "words": 326,
+      "overall": 709,
+      "activities": 383,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": true
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.25,
+        0.5,
+        0.25
+      ],
+      "criterion": 0.578515625,
+      "person_words": 0.5578125,
+      "person_overall": 0.5992187499999999,
+      "words": 322,
+      "overall": 689,
+      "activities": 367,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.25,
+        0.75,
+        0.0
+      ],
+      "criterion": 0.56171875,
+      "person_words": 0.5406249999999999,
+      "person_overall": 0.5828125000000001,
+      "words": 314,
+      "overall": 670,
+      "activities": 356,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.5,
+        0.0,
+        0.5
+      ],
+      "criterion": 0.584375,
+      "person_words": 0.5562499999999999,
+      "person_overall": 0.6125,
+      "words": 325,
+      "overall": 710,
+      "activities": 385,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": true
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.5,
+        0.25,
+        0.25
+      ],
+      "criterion": 0.576171875,
+      "person_words": 0.5499999999999999,
+      "person_overall": 0.60234375,
+      "words": 320,
+      "overall": 696,
+      "activities": 376,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.5,
+        0.5,
+        0.0
+      ],
+      "criterion": 0.569921875,
+      "person_words": 0.546875,
+      "person_overall": 0.59296875,
+      "words": 318,
+      "overall": 684,
+      "activities": 366,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.75,
+        0.0,
+        0.25
+      ],
+      "criterion": 0.57109375,
+      "person_words": 0.5390625,
+      "person_overall": 0.603125,
+      "words": 315,
+      "overall": 696,
+      "activities": 381,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.75,
+        0.25,
+        0.0
+      ],
+      "criterion": 0.56875,
+      "person_words": 0.5390625,
+      "person_overall": 0.5984375,
+      "words": 316,
+      "overall": 691,
+      "activities": 375,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "criterion": 0.546875,
+      "person_words": 0.5125,
+      "person_overall": 0.58125,
+      "words": 304,
+      "overall": 675,
+      "activities": 371,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.25,
+        0.0,
+        0.0,
+        0.75
+      ],
+      "criterion": 0.584765625,
+      "person_words": 0.5515625,
+      "person_overall": 0.61796875,
+      "words": 319,
+      "overall": 710,
+      "activities": 391,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.25,
+        0.0,
+        0.25,
+        0.5
+      ],
+      "criterion": 0.58828125,
+      "person_words": 0.5625,
+      "person_overall": 0.6140625,
+      "words": 324,
+      "overall": 706,
+      "activities": 382,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": true
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.25,
+        0.0,
+        0.5,
+        0.25
+      ],
+      "criterion": 0.56328125,
+      "person_words": 0.5375,
+      "person_overall": 0.5890625,
+      "words": 309,
+      "overall": 675,
+      "activities": 366,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.25,
+        0.0,
+        0.75,
+        0.0
+      ],
+      "criterion": 0.5476562500000001,
+      "person_words": 0.5218750000000001,
+      "person_overall": 0.5734375,
+      "words": 299,
+      "overall": 656,
+      "activities": 357,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.25,
+        0.25,
+        0.0,
+        0.5
+      ],
+      "criterion": 0.5921875000000001,
+      "person_words": 0.5593750000000001,
+      "person_overall": 0.625,
+      "words": 327,
+      "overall": 724,
+      "activities": 397,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": true
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "criterion": 0.589453125,
+      "person_words": 0.565625,
+      "person_overall": 0.61328125,
+      "words": 333,
+      "overall": 714,
+      "activities": 381,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": true
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.25,
+        0.25,
+        0.5,
+        0.0
+      ],
+      "criterion": 0.569140625,
+      "person_words": 0.5453125,
+      "person_overall": 0.59296875,
+      "words": 317,
+      "overall": 683,
+      "activities": 366,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.25,
+        0.5,
+        0.0,
+        0.25
+      ],
+      "criterion": 0.568359375,
+      "person_words": 0.5328125,
+      "person_overall": 0.60390625,
+      "words": 314,
+      "overall": 701,
+      "activities": 387,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.25,
+        0.5,
+        0.25,
+        0.0
+      ],
+      "criterion": 0.5648437500000001,
+      "person_words": 0.5328125,
+      "person_overall": 0.596875,
+      "words": 313,
+      "overall": 691,
+      "activities": 378,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.25,
+        0.75,
+        0.0,
+        0.0
+      ],
+      "criterion": 0.546875,
+      "person_words": 0.509375,
+      "person_overall": 0.5843750000000001,
+      "words": 303,
+      "overall": 680,
+      "activities": 377,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.5,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "criterion": 0.549609375,
+      "person_words": 0.5125,
+      "person_overall": 0.58671875,
+      "words": 296,
+      "overall": 674,
+      "activities": 378,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.5,
+        0.0,
+        0.25,
+        0.25
+      ],
+      "criterion": 0.5445312499999999,
+      "person_words": 0.5015624999999999,
+      "person_overall": 0.5875,
+      "words": 292,
+      "overall": 677,
+      "activities": 385,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "criterion": 0.53984375,
+      "person_words": 0.503125,
+      "person_overall": 0.5765625,
+      "words": 291,
+      "overall": 660,
+      "activities": 369,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.5,
+        0.25,
+        0.0,
+        0.25
+      ],
+      "criterion": 0.56171875,
+      "person_words": 0.5249999999999999,
+      "person_overall": 0.5984375000000001,
+      "words": 309,
+      "overall": 694,
+      "activities": 385,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.5,
+        0.25,
+        0.25,
+        0.0
+      ],
+      "criterion": 0.5578124999999999,
+      "person_words": 0.5203125,
+      "person_overall": 0.5953124999999999,
+      "words": 306,
+      "overall": 689,
+      "activities": 383,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.5,
+        0.5,
+        0.0,
+        0.0
+      ],
+      "criterion": 0.5546875,
+      "person_words": 0.521875,
+      "person_overall": 0.5874999999999999,
+      "words": 309,
+      "overall": 685,
+      "activities": 376,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.75,
+        0.0,
+        0.0,
+        0.25
+      ],
+      "criterion": 0.5046875,
+      "person_words": 0.45625000000000004,
+      "person_overall": 0.553125,
+      "words": 263,
+      "overall": 633,
+      "activities": 370,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.75,
+        0.0,
+        0.25,
+        0.0
+      ],
+      "criterion": 0.508203125,
+      "person_words": 0.45937500000000003,
+      "person_overall": 0.55703125,
+      "words": 266,
+      "overall": 639,
+      "activities": 373,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.75,
+        0.25,
+        0.0,
+        0.0
+      ],
+      "criterion": 0.5230468749999999,
+      "person_words": 0.47812499999999997,
+      "person_overall": 0.5679687499999999,
+      "words": 279,
+      "overall": 655,
+      "activities": 376,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "criterion": 0.474609375,
+      "person_words": 0.421875,
+      "person_overall": 0.52734375,
+      "words": 243,
+      "overall": 602,
+      "activities": 359,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.25,
+        0.0,
+        0.0,
+        0.0,
+        0.75
+      ],
+      "criterion": 0.575390625,
+      "person_words": 0.5390625,
+      "person_overall": 0.61171875,
+      "words": 313,
+      "overall": 703,
+      "activities": 390,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.25,
+        0.0,
+        0.0,
+        0.25,
+        0.5
+      ],
+      "criterion": 0.583203125,
+      "person_words": 0.553125,
+      "person_overall": 0.61328125,
+      "words": 320,
+      "overall": 704,
+      "activities": 384,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.25,
+        0.0,
+        0.0,
+        0.5,
+        0.25
+      ],
+      "criterion": 0.565625,
+      "person_words": 0.5375000000000001,
+      "person_overall": 0.59375,
+      "words": 309,
+      "overall": 681,
+      "activities": 372,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.25,
+        0.0,
+        0.0,
+        0.75,
+        0.0
+      ],
+      "criterion": 0.54921875,
+      "person_words": 0.528125,
+      "person_overall": 0.5703125,
+      "words": 303,
+      "overall": 655,
+      "activities": 352,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.25,
+        0.0,
+        0.25,
+        0.0,
+        0.5
+      ],
+      "criterion": 0.580859375,
+      "person_words": 0.546875,
+      "person_overall": 0.61484375,
+      "words": 319,
+      "overall": 712,
+      "activities": 393,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.25,
+        0.0,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "criterion": 0.580859375,
+      "person_words": 0.553125,
+      "person_overall": 0.60859375,
+      "words": 323,
+      "overall": 706,
+      "activities": 383,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": true
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.25,
+        0.0,
+        0.25,
+        0.5,
+        0.0
+      ],
+      "criterion": 0.56640625,
+      "person_words": 0.540625,
+      "person_overall": 0.5921875,
+      "words": 313,
+      "overall": 682,
+      "activities": 369,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.25,
+        0.0,
+        0.5,
+        0.0,
+        0.25
+      ],
+      "criterion": 0.575390625,
+      "person_words": 0.540625,
+      "person_overall": 0.61015625,
+      "words": 318,
+      "overall": 708,
+      "activities": 390,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.25,
+        0.0,
+        0.5,
+        0.25,
+        0.0
+      ],
+      "criterion": 0.5671875000000001,
+      "person_words": 0.5375000000000001,
+      "person_overall": 0.596875,
+      "words": 315,
+      "overall": 693,
+      "activities": 378,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.25,
+        0.0,
+        0.75,
+        0.0,
+        0.0
+      ],
+      "criterion": 0.559765625,
+      "person_words": 0.5234375,
+      "person_overall": 0.59609375,
+      "words": 310,
+      "overall": 693,
+      "activities": 383,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.25,
+        0.25,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "criterion": 0.5679687499999999,
+      "person_words": 0.528125,
+      "person_overall": 0.6078125,
+      "words": 306,
+      "overall": 699,
+      "activities": 393,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.25,
+        0.25,
+        0.0,
+        0.25,
+        0.25
+      ],
+      "criterion": 0.565234375,
+      "person_words": 0.53125,
+      "person_overall": 0.5992187499999999,
+      "words": 310,
+      "overall": 693,
+      "activities": 383,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.25,
+        0.25,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "criterion": 0.554296875,
+      "person_words": 0.5234375,
+      "person_overall": 0.58515625,
+      "words": 302,
+      "overall": 672,
+      "activities": 370,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.25,
+        0.25,
+        0.25,
+        0.0,
+        0.25
+      ],
+      "criterion": 0.55859375,
+      "person_words": 0.51875,
+      "person_overall": 0.5984375,
+      "words": 307,
+      "overall": 699,
+      "activities": 392,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        0.0
+      ],
+      "criterion": 0.5554687500000001,
+      "person_words": 0.51875,
+      "person_overall": 0.5921875000000001,
+      "words": 306,
+      "overall": 689,
+      "activities": 383,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.25,
+        0.25,
+        0.5,
+        0.0,
+        0.0
+      ],
+      "criterion": 0.563671875,
+      "person_words": 0.5265624999999999,
+      "person_overall": 0.60078125,
+      "words": 312,
+      "overall": 699,
+      "activities": 387,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.25,
+        0.5,
+        0.0,
+        0.0,
+        0.25
+      ],
+      "criterion": 0.525390625,
+      "person_words": 0.478125,
+      "person_overall": 0.57265625,
+      "words": 278,
+      "overall": 661,
+      "activities": 383,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.25,
+        0.5,
+        0.0,
+        0.25,
+        0.0
+      ],
+      "criterion": 0.5296875000000001,
+      "person_words": 0.4828125,
+      "person_overall": 0.5765625000000001,
+      "words": 280,
+      "overall": 664,
+      "activities": 384,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.25,
+        0.5,
+        0.25,
+        0.0,
+        0.0
+      ],
+      "criterion": 0.552734375,
+      "person_words": 0.5093749999999999,
+      "person_overall": 0.59609375,
+      "words": 300,
+      "overall": 691,
+      "activities": 391,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.25,
+        0.75,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "criterion": 0.498046875,
+      "person_words": 0.4453125,
+      "person_overall": 0.55078125,
+      "words": 258,
+      "overall": 632,
+      "activities": 374,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.5,
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "criterion": 0.5589843750000001,
+      "person_words": 0.5171875,
+      "person_overall": 0.60078125,
+      "words": 300,
+      "overall": 690,
+      "activities": 390,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.5,
+        0.0,
+        0.0,
+        0.25,
+        0.25
+      ],
+      "criterion": 0.564453125,
+      "person_words": 0.5265624999999999,
+      "person_overall": 0.60234375,
+      "words": 305,
+      "overall": 693,
+      "activities": 388,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.5,
+        0.0,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "criterion": 0.5542968749999999,
+      "person_words": 0.521875,
+      "person_overall": 0.58671875,
+      "words": 300,
+      "overall": 673,
+      "activities": 373,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.5,
+        0.0,
+        0.25,
+        0.0,
+        0.25
+      ],
+      "criterion": 0.5671875,
+      "person_words": 0.528125,
+      "person_overall": 0.6062500000000001,
+      "words": 311,
+      "overall": 705,
+      "activities": 394,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.5,
+        0.0,
+        0.25,
+        0.25,
+        0.0
+      ],
+      "criterion": 0.5582031249999999,
+      "person_words": 0.5249999999999999,
+      "person_overall": 0.5914062499999999,
+      "words": 307,
+      "overall": 687,
+      "activities": 380,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.5,
+        0.0,
+        0.5,
+        0.0,
+        0.0
+      ],
+      "criterion": 0.5609375000000001,
+      "person_words": 0.521875,
+      "person_overall": 0.6000000000000001,
+      "words": 308,
+      "overall": 698,
+      "activities": 390,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.5,
+        0.25,
+        0.0,
+        0.0,
+        0.25
+      ],
+      "criterion": 0.536328125,
+      "person_words": 0.4875,
+      "person_overall": 0.58515625,
+      "words": 288,
+      "overall": 678,
+      "activities": 390,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.5,
+        0.25,
+        0.0,
+        0.25,
+        0.0
+      ],
+      "criterion": 0.54375,
+      "person_words": 0.5,
+      "person_overall": 0.5874999999999999,
+      "words": 292,
+      "overall": 677,
+      "activities": 385,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.5,
+        0.25,
+        0.25,
+        0.0,
+        0.0
+      ],
+      "criterion": 0.5503906249999999,
+      "person_words": 0.5078125,
+      "person_overall": 0.5929687499999999,
+      "words": 302,
+      "overall": 693,
+      "activities": 391,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.5,
+        0.5,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "criterion": 0.504296875,
+      "person_words": 0.44843749999999993,
+      "person_overall": 0.56015625,
+      "words": 264,
+      "overall": 646,
+      "activities": 382,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.75,
+        0.0,
+        0.0,
+        0.0,
+        0.25
+      ],
+      "criterion": 0.535546875,
+      "person_words": 0.490625,
+      "person_overall": 0.58046875,
+      "words": 286,
+      "overall": 669,
+      "activities": 383,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.75,
+        0.0,
+        0.0,
+        0.25,
+        0.0
+      ],
+      "criterion": 0.541015625,
+      "person_words": 0.4984375,
+      "person_overall": 0.58359375,
+      "words": 289,
+      "overall": 672,
+      "activities": 383,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.75,
+        0.0,
+        0.25,
+        0.0,
+        0.0
+      ],
+      "criterion": 0.541015625,
+      "person_words": 0.496875,
+      "person_overall": 0.58515625,
+      "words": 294,
+      "overall": 683,
+      "activities": 389,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.75,
+        0.25,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "criterion": 0.512890625,
+      "person_words": 0.4609375,
+      "person_overall": 0.5648437500000001,
+      "words": 273,
+      "overall": 655,
+      "activities": 382,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "criterion": 0.519140625,
+      "person_words": 0.4734375,
+      "person_overall": 0.56484375,
+      "words": 277,
+      "overall": 652,
+      "activities": 375,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.75
+      ],
+      "criterion": 0.58828125,
+      "person_words": 0.5625,
+      "person_overall": 0.6140625,
+      "words": 324,
+      "overall": 705,
+      "activities": 381,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": true
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.0,
+        0.0,
+        0.0,
+        0.25,
+        0.5
+      ],
+      "criterion": 0.5874999999999999,
+      "person_words": 0.5625,
+      "person_overall": 0.6124999999999999,
+      "words": 323,
+      "overall": 702,
+      "activities": 379,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.0,
+        0.0,
+        0.0,
+        0.5,
+        0.25
+      ],
+      "criterion": 0.576953125,
+      "person_words": 0.55625,
+      "person_overall": 0.59765625,
+      "words": 319,
+      "overall": 685,
+      "activities": 366,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.0,
+        0.0,
+        0.0,
+        0.75,
+        0.0
+      ],
+      "criterion": 0.551171875,
+      "person_words": 0.53125,
+      "person_overall": 0.57109375,
+      "words": 302,
+      "overall": 652,
+      "activities": 350,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.0,
+        0.0,
+        0.25,
+        0.0,
+        0.5
+      ],
+      "criterion": 0.594921875,
+      "person_words": 0.56875,
+      "person_overall": 0.62109375,
+      "words": 329,
+      "overall": 719,
+      "activities": 390,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": true
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.0,
+        0.0,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "criterion": 0.5960937500000001,
+      "person_words": 0.5734375,
+      "person_overall": 0.61875,
+      "words": 332,
+      "overall": 714,
+      "activities": 382,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": true
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.0,
+        0.0,
+        0.25,
+        0.5,
+        0.0
+      ],
+      "criterion": 0.575,
+      "person_words": 0.5515625,
+      "person_overall": 0.5984375,
+      "words": 319,
+      "overall": 689,
+      "activities": 370,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.0,
+        0.0,
+        0.5,
+        0.0,
+        0.25
+      ],
+      "criterion": 0.5824218750000001,
+      "person_words": 0.553125,
+      "person_overall": 0.6117187500000001,
+      "words": 323,
+      "overall": 708,
+      "activities": 385,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": true
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.0,
+        0.0,
+        0.5,
+        0.25,
+        0.0
+      ],
+      "criterion": 0.576171875,
+      "person_words": 0.5484375,
+      "person_overall": 0.60390625,
+      "words": 321,
+      "overall": 699,
+      "activities": 378,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.0,
+        0.0,
+        0.75,
+        0.0,
+        0.0
+      ],
+      "criterion": 0.559375,
+      "person_words": 0.5265624999999999,
+      "person_overall": 0.5921875000000001,
+      "words": 309,
+      "overall": 685,
+      "activities": 376,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.0,
+        0.25,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "criterion": 0.577734375,
+      "person_words": 0.546875,
+      "person_overall": 0.60859375,
+      "words": 316,
+      "overall": 700,
+      "activities": 384,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.0,
+        0.25,
+        0.0,
+        0.25,
+        0.25
+      ],
+      "criterion": 0.5894531249999999,
+      "person_words": 0.5609375,
+      "person_overall": 0.61796875,
+      "words": 322,
+      "overall": 709,
+      "activities": 387,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": true
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.0,
+        0.25,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "criterion": 0.573828125,
+      "person_words": 0.546875,
+      "person_overall": 0.60078125,
+      "words": 315,
+      "overall": 689,
+      "activities": 374,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.0,
+        0.25,
+        0.25,
+        0.0,
+        0.25
+      ],
+      "criterion": 0.58828125,
+      "person_words": 0.5546875,
+      "person_overall": 0.621875,
+      "words": 325,
+      "overall": 722,
+      "activities": 397,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": true
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.0,
+        0.25,
+        0.25,
+        0.25,
+        0.0
+      ],
+      "criterion": 0.594921875,
+      "person_words": 0.571875,
+      "person_overall": 0.61796875,
+      "words": 334,
+      "overall": 716,
+      "activities": 382,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": true
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.0,
+        0.25,
+        0.5,
+        0.0,
+        0.0
+      ],
+      "criterion": 0.5667968750000001,
+      "person_words": 0.5328125,
+      "person_overall": 0.60078125,
+      "words": 314,
+      "overall": 698,
+      "activities": 384,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.0,
+        0.5,
+        0.0,
+        0.0,
+        0.25
+      ],
+      "criterion": 0.5425781249999999,
+      "person_words": 0.509375,
+      "person_overall": 0.5757812499999999,
+      "words": 294,
+      "overall": 662,
+      "activities": 368,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.0,
+        0.5,
+        0.0,
+        0.25,
+        0.0
+      ],
+      "criterion": 0.54296875,
+      "person_words": 0.503125,
+      "person_overall": 0.5828125,
+      "words": 292,
+      "overall": 671,
+      "activities": 379,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.0,
+        0.5,
+        0.25,
+        0.0,
+        0.0
+      ],
+      "criterion": 0.563671875,
+      "person_words": 0.525,
+      "person_overall": 0.60234375,
+      "words": 308,
+      "overall": 698,
+      "activities": 390,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.0,
+        0.75,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "criterion": 0.504296875,
+      "person_words": 0.4609375,
+      "person_overall": 0.54765625,
+      "words": 264,
+      "overall": 626,
+      "activities": 362,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.25,
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "criterion": 0.5726562500000001,
+      "person_words": 0.5375,
+      "person_overall": 0.6078125000000001,
+      "words": 311,
+      "overall": 698,
+      "activities": 387,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.25,
+        0.0,
+        0.0,
+        0.25,
+        0.25
+      ],
+      "criterion": 0.583984375,
+      "person_words": 0.5531250000000001,
+      "person_overall": 0.6148437499999999,
+      "words": 320,
+      "overall": 706,
+      "activities": 386,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": true
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.25,
+        0.0,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "criterion": 0.566796875,
+      "person_words": 0.5390625,
+      "person_overall": 0.59453125,
+      "words": 311,
+      "overall": 684,
+      "activities": 373,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.25,
+        0.0,
+        0.25,
+        0.0,
+        0.25
+      ],
+      "criterion": 0.579296875,
+      "person_words": 0.546875,
+      "person_overall": 0.61171875,
+      "words": 320,
+      "overall": 712,
+      "activities": 392,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": true
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.25,
+        0.0,
+        0.25,
+        0.25,
+        0.0
+      ],
+      "criterion": 0.580078125,
+      "person_words": 0.5515625,
+      "person_overall": 0.60859375,
+      "words": 321,
+      "overall": 707,
+      "activities": 386,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": true
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.25,
+        0.0,
+        0.5,
+        0.0,
+        0.0
+      ],
+      "criterion": 0.5707031250000001,
+      "person_words": 0.5375000000000001,
+      "person_overall": 0.60390625,
+      "words": 315,
+      "overall": 702,
+      "activities": 387,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.25,
+        0.25,
+        0.0,
+        0.0,
+        0.25
+      ],
+      "criterion": 0.566796875,
+      "person_words": 0.528125,
+      "person_overall": 0.60546875,
+      "words": 306,
+      "overall": 696,
+      "activities": 390,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.25,
+        0.25,
+        0.0,
+        0.25,
+        0.0
+      ],
+      "criterion": 0.56875,
+      "person_words": 0.5359375,
+      "person_overall": 0.6015625,
+      "words": 311,
+      "overall": 694,
+      "activities": 383,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        0.0,
+        0.0
+      ],
+      "criterion": 0.56171875,
+      "person_words": 0.521875,
+      "person_overall": 0.6015625,
+      "words": 309,
+      "overall": 702,
+      "activities": 393,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.25,
+        0.5,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "criterion": 0.53359375,
+      "person_words": 0.4890625,
+      "person_overall": 0.578125,
+      "words": 284,
+      "overall": 665,
+      "activities": 381,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.5,
+        0.0,
+        0.0,
+        0.0,
+        0.25
+      ],
+      "criterion": 0.555859375,
+      "person_words": 0.515625,
+      "person_overall": 0.59609375,
+      "words": 299,
+      "overall": 686,
+      "activities": 387,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.5,
+        0.0,
+        0.0,
+        0.25,
+        0.0
+      ],
+      "criterion": 0.5687500000000001,
+      "person_words": 0.5328125,
+      "person_overall": 0.6046875,
+      "words": 309,
+      "overall": 697,
+      "activities": 388,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.5,
+        0.0,
+        0.25,
+        0.0,
+        0.0
+      ],
+      "criterion": 0.56328125,
+      "person_words": 0.5265625,
+      "person_overall": 0.6,
+      "words": 309,
+      "overall": 699,
+      "activities": 390,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.5,
+        0.25,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "criterion": 0.539453125,
+      "person_words": 0.49062500000000003,
+      "person_overall": 0.58828125,
+      "words": 289,
+      "overall": 681,
+      "activities": 392,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.75,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "criterion": 0.5359375,
+      "person_words": 0.48906250000000007,
+      "person_overall": 0.5828125,
+      "words": 286,
+      "overall": 674,
+      "activities": 388,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.5,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "criterion": 0.5765625,
+      "person_words": 0.5515625,
+      "person_overall": 0.6015625,
+      "words": 317,
+      "overall": 690,
+      "activities": 373,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.5,
+        0.0,
+        0.0,
+        0.0,
+        0.25,
+        0.25
+      ],
+      "criterion": 0.583984375,
+      "person_words": 0.559375,
+      "person_overall": 0.60859375,
+      "words": 321,
+      "overall": 698,
+      "activities": 377,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.5,
+        0.0,
+        0.0,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "criterion": 0.577734375,
+      "person_words": 0.5625,
+      "person_overall": 0.59296875,
+      "words": 321,
+      "overall": 678,
+      "activities": 357,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.5,
+        0.0,
+        0.0,
+        0.25,
+        0.0,
+        0.25
+      ],
+      "criterion": 0.59609375,
+      "person_words": 0.5703125,
+      "person_overall": 0.621875,
+      "words": 329,
+      "overall": 717,
+      "activities": 388,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": true
+    },
+    {
+      "weights": [
+        0.0,
+        0.5,
+        0.0,
+        0.0,
+        0.25,
+        0.25,
+        0.0
+      ],
+      "criterion": 0.5921875000000001,
+      "person_words": 0.5687500000000001,
+      "person_overall": 0.6156250000000001,
+      "words": 330,
+      "overall": 711,
+      "activities": 381,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": true
+    },
+    {
+      "weights": [
+        0.0,
+        0.5,
+        0.0,
+        0.0,
+        0.5,
+        0.0,
+        0.0
+      ],
+      "criterion": 0.58203125,
+      "person_words": 0.5515625,
+      "person_overall": 0.6125,
+      "words": 321,
+      "overall": 708,
+      "activities": 387,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": true
+    },
+    {
+      "weights": [
+        0.0,
+        0.5,
+        0.0,
+        0.25,
+        0.0,
+        0.0,
+        0.25
+      ],
+      "criterion": 0.565625,
+      "person_words": 0.5328125,
+      "person_overall": 0.5984375,
+      "words": 306,
+      "overall": 687,
+      "activities": 381,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.5,
+        0.0,
+        0.25,
+        0.0,
+        0.25,
+        0.0
+      ],
+      "criterion": 0.577734375,
+      "person_words": 0.5515625,
+      "person_overall": 0.6039062500000001,
+      "words": 317,
+      "overall": 694,
+      "activities": 377,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.5,
+        0.0,
+        0.25,
+        0.25,
+        0.0,
+        0.0
+      ],
+      "criterion": 0.589453125,
+      "person_words": 0.55625,
+      "person_overall": 0.62265625,
+      "words": 324,
+      "overall": 721,
+      "activities": 397,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": true
+    },
+    {
+      "weights": [
+        0.0,
+        0.5,
+        0.0,
+        0.5,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "criterion": 0.53828125,
+      "person_words": 0.5046875,
+      "person_overall": 0.571875,
+      "words": 290,
+      "overall": 656,
+      "activities": 366,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.5,
+        0.25,
+        0.0,
+        0.0,
+        0.0,
+        0.25
+      ],
+      "criterion": 0.5703125,
+      "person_words": 0.5359375000000001,
+      "person_overall": 0.6046875,
+      "words": 310,
+      "overall": 696,
+      "activities": 386,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.5,
+        0.25,
+        0.0,
+        0.0,
+        0.25,
+        0.0
+      ],
+      "criterion": 0.584765625,
+      "person_words": 0.5546875,
+      "person_overall": 0.6148437499999999,
+      "words": 320,
+      "overall": 703,
+      "activities": 383,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.5,
+        0.25,
+        0.0,
+        0.25,
+        0.0,
+        0.0
+      ],
+      "criterion": 0.58359375,
+      "person_words": 0.55,
+      "person_overall": 0.6171875,
+      "words": 321,
+      "overall": 714,
+      "activities": 393,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": true
+    },
+    {
+      "weights": [
+        0.0,
+        0.5,
+        0.25,
+        0.25,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "criterion": 0.56640625,
+      "person_words": 0.5265624999999999,
+      "person_overall": 0.60625,
+      "words": 304,
+      "overall": 697,
+      "activities": 393,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.5,
+        0.5,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "criterion": 0.55625,
+      "person_words": 0.5125,
+      "person_overall": 0.6000000000000001,
+      "words": 299,
+      "overall": 692,
+      "activities": 393,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.75,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.25
+      ],
+      "criterion": 0.565234375,
+      "person_words": 0.54375,
+      "person_overall": 0.58671875,
+      "words": 313,
+      "overall": 674,
+      "activities": 361,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.75,
+        0.0,
+        0.0,
+        0.0,
+        0.25,
+        0.0
+      ],
+      "criterion": 0.5765625000000001,
+      "person_words": 0.55,
+      "person_overall": 0.603125,
+      "words": 316,
+      "overall": 691,
+      "activities": 375,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.75,
+        0.0,
+        0.0,
+        0.25,
+        0.0,
+        0.0
+      ],
+      "criterion": 0.5894531249999999,
+      "person_words": 0.5640624999999999,
+      "person_overall": 0.61484375,
+      "words": 326,
+      "overall": 708,
+      "activities": 382,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": true
+    },
+    {
+      "weights": [
+        0.0,
+        0.75,
+        0.0,
+        0.25,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "criterion": 0.566796875,
+      "person_words": 0.5390625,
+      "person_overall": 0.59453125,
+      "words": 309,
+      "overall": 682,
+      "activities": 373,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        0.75,
+        0.25,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "criterion": 0.569921875,
+      "person_words": 0.5390625,
+      "person_overall": 0.60078125,
+      "words": 310,
+      "overall": 689,
+      "activities": 379,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "criterion": 0.555859375,
+      "person_words": 0.540625,
+      "person_overall": 0.57109375,
+      "words": 310,
+      "overall": 654,
+      "activities": 344,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.75
+      ],
+      "criterion": 0.58125,
+      "person_words": 0.55,
+      "person_overall": 0.6124999999999999,
+      "words": 318,
+      "overall": 703,
+      "activities": 385,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.25,
+        0.5
+      ],
+      "criterion": 0.587890625,
+      "person_words": 0.5625,
+      "person_overall": 0.61328125,
+      "words": 324,
+      "overall": 705,
+      "activities": 381,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": true
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.5,
+        0.25
+      ],
+      "criterion": 0.569921875,
+      "person_words": 0.5484375,
+      "person_overall": 0.59140625,
+      "words": 315,
+      "overall": 678,
+      "activities": 363,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.75,
+        0.0
+      ],
+      "criterion": 0.5546875,
+      "person_words": 0.5375,
+      "person_overall": 0.571875,
+      "words": 307,
+      "overall": 654,
+      "activities": 347,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.0,
+        0.0,
+        0.25,
+        0.0,
+        0.5
+      ],
+      "criterion": 0.598828125,
+      "person_words": 0.5703125,
+      "person_overall": 0.62734375,
+      "words": 331,
+      "overall": 726,
+      "activities": 395,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": true
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.0,
+        0.0,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "criterion": 0.58671875,
+      "person_words": 0.5609375,
+      "person_overall": 0.6124999999999999,
+      "words": 324,
+      "overall": 705,
+      "activities": 381,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": true
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.0,
+        0.0,
+        0.25,
+        0.5,
+        0.0
+      ],
+      "criterion": 0.580078125,
+      "person_words": 0.5609375,
+      "person_overall": 0.5992187499999999,
+      "words": 324,
+      "overall": 690,
+      "activities": 366,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.0,
+        0.0,
+        0.5,
+        0.0,
+        0.25
+      ],
+      "criterion": 0.585546875,
+      "person_words": 0.5578125,
+      "person_overall": 0.61328125,
+      "words": 325,
+      "overall": 710,
+      "activities": 385,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": true
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.0,
+        0.0,
+        0.5,
+        0.25,
+        0.0
+      ],
+      "criterion": 0.5753906249999999,
+      "person_words": 0.5484374999999999,
+      "person_overall": 0.60234375,
+      "words": 320,
+      "overall": 697,
+      "activities": 377,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.0,
+        0.0,
+        0.75,
+        0.0,
+        0.0
+      ],
+      "criterion": 0.56875,
+      "person_words": 0.5375,
+      "person_overall": 0.6,
+      "words": 314,
+      "overall": 693,
+      "activities": 379,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.0,
+        0.25,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "criterion": 0.5828125000000001,
+      "person_words": 0.55,
+      "person_overall": 0.6156250000000001,
+      "words": 318,
+      "overall": 707,
+      "activities": 389,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.0,
+        0.25,
+        0.0,
+        0.25,
+        0.25
+      ],
+      "criterion": 0.58515625,
+      "person_words": 0.5578125,
+      "person_overall": 0.6125,
+      "words": 321,
+      "overall": 704,
+      "activities": 383,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.0,
+        0.25,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "criterion": 0.571484375,
+      "person_words": 0.5484375,
+      "person_overall": 0.59453125,
+      "words": 315,
+      "overall": 681,
+      "activities": 366,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.0,
+        0.25,
+        0.25,
+        0.0,
+        0.25
+      ],
+      "criterion": 0.5933593749999999,
+      "person_words": 0.5609375,
+      "person_overall": 0.62578125,
+      "words": 328,
+      "overall": 725,
+      "activities": 397,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": true
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.0,
+        0.25,
+        0.25,
+        0.25,
+        0.0
+      ],
+      "criterion": 0.590234375,
+      "person_words": 0.5671875,
+      "person_overall": 0.61328125,
+      "words": 332,
+      "overall": 712,
+      "activities": 380,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": true
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.0,
+        0.25,
+        0.5,
+        0.0,
+        0.0
+      ],
+      "criterion": 0.569921875,
+      "person_words": 0.534375,
+      "person_overall": 0.60546875,
+      "words": 314,
+      "overall": 702,
+      "activities": 388,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.0,
+        0.5,
+        0.0,
+        0.0,
+        0.25
+      ],
+      "criterion": 0.5472656250000001,
+      "person_words": 0.509375,
+      "person_overall": 0.58515625,
+      "words": 294,
+      "overall": 672,
+      "activities": 378,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.0,
+        0.5,
+        0.0,
+        0.25,
+        0.0
+      ],
+      "criterion": 0.5414062500000001,
+      "person_words": 0.4984375,
+      "person_overall": 0.5843750000000001,
+      "words": 290,
+      "overall": 674,
+      "activities": 384,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.0,
+        0.5,
+        0.25,
+        0.0,
+        0.0
+      ],
+      "criterion": 0.5667968750000001,
+      "person_words": 0.5296875,
+      "person_overall": 0.6039062500000001,
+      "words": 310,
+      "overall": 699,
+      "activities": 389,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.0,
+        0.75,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "criterion": 0.5078125,
+      "person_words": 0.4609375,
+      "person_overall": 0.5546875,
+      "words": 265,
+      "overall": 634,
+      "activities": 369,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.25,
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "criterion": 0.57265625,
+      "person_words": 0.5359375,
+      "person_overall": 0.609375,
+      "words": 311,
+      "overall": 700,
+      "activities": 389,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.25,
+        0.0,
+        0.0,
+        0.25,
+        0.25
+      ],
+      "criterion": 0.579296875,
+      "person_words": 0.5484375,
+      "person_overall": 0.6101562500000001,
+      "words": 317,
+      "overall": 701,
+      "activities": 384,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.25,
+        0.0,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "criterion": 0.5640625,
+      "person_words": 0.534375,
+      "person_overall": 0.59375,
+      "words": 307,
+      "overall": 681,
+      "activities": 374,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.25,
+        0.0,
+        0.25,
+        0.0,
+        0.25
+      ],
+      "criterion": 0.58046875,
+      "person_words": 0.546875,
+      "person_overall": 0.6140625,
+      "words": 319,
+      "overall": 712,
+      "activities": 393,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.25,
+        0.0,
+        0.25,
+        0.25,
+        0.0
+      ],
+      "criterion": 0.58046875,
+      "person_words": 0.5546875,
+      "person_overall": 0.60625,
+      "words": 323,
+      "overall": 704,
+      "activities": 381,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.25,
+        0.0,
+        0.5,
+        0.0,
+        0.0
+      ],
+      "criterion": 0.574609375,
+      "person_words": 0.5406249999999999,
+      "person_overall": 0.60859375,
+      "words": 318,
+      "overall": 707,
+      "activities": 389,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.25,
+        0.25,
+        0.0,
+        0.0,
+        0.25
+      ],
+      "criterion": 0.562109375,
+      "person_words": 0.5203125,
+      "person_overall": 0.6039062500000001,
+      "words": 301,
+      "overall": 694,
+      "activities": 393,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.25,
+        0.25,
+        0.0,
+        0.25,
+        0.0
+      ],
+      "criterion": 0.565234375,
+      "person_words": 0.5296875000000001,
+      "person_overall": 0.6007812499999999,
+      "words": 308,
+      "overall": 693,
+      "activities": 385,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.25,
+        0.25,
+        0.25,
+        0.0,
+        0.0
+      ],
+      "criterion": 0.565234375,
+      "person_words": 0.5265625,
+      "person_overall": 0.60390625,
+      "words": 310,
+      "overall": 703,
+      "activities": 393,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.25,
+        0.5,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "criterion": 0.52421875,
+      "person_words": 0.4765625,
+      "person_overall": 0.5718749999999999,
+      "words": 277,
+      "overall": 660,
+      "activities": 383,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.5,
+        0.0,
+        0.0,
+        0.0,
+        0.25
+      ],
+      "criterion": 0.55859375,
+      "person_words": 0.5171875,
+      "person_overall": 0.6,
+      "words": 300,
+      "overall": 689,
+      "activities": 389,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.5,
+        0.0,
+        0.0,
+        0.25,
+        0.0
+      ],
+      "criterion": 0.5664062500000001,
+      "person_words": 0.5296875000000001,
+      "person_overall": 0.6031250000000001,
+      "words": 307,
+      "overall": 694,
+      "activities": 387,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.5,
+        0.0,
+        0.25,
+        0.0,
+        0.0
+      ],
+      "criterion": 0.5640625,
+      "person_words": 0.5265625,
+      "person_overall": 0.6015625,
+      "words": 309,
+      "overall": 700,
+      "activities": 391,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.5,
+        0.25,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "criterion": 0.534375,
+      "person_words": 0.4859375,
+      "person_overall": 0.5828125,
+      "words": 287,
+      "overall": 675,
+      "activities": 388,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.75,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "criterion": 0.5355468750000001,
+      "person_words": 0.490625,
+      "person_overall": 0.5804687500000001,
+      "words": 286,
+      "overall": 669,
+      "activities": 383,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.25,
+        0.25,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "criterion": 0.5832031249999999,
+      "person_words": 0.5562499999999999,
+      "person_overall": 0.61015625,
+      "words": 320,
+      "overall": 700,
+      "activities": 380,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.25,
+        0.25,
+        0.0,
+        0.0,
+        0.0,
+        0.25,
+        0.25
+      ],
+      "criterion": 0.588671875,
+      "person_words": 0.5640625,
+      "person_overall": 0.61328125,
+      "words": 324,
+      "overall": 703,
+      "activities": 379,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.25,
+        0.25,
+        0.0,
+        0.0,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "criterion": 0.5796874999999999,
+      "person_words": 0.559375,
+      "person_overall": 0.5999999999999999,
+      "words": 320,
+      "overall": 687,
+      "activities": 367,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.25,
+        0.25,
+        0.0,
+        0.0,
+        0.25,
+        0.0,
+        0.25
+      ],
+      "criterion": 0.59296875,
+      "person_words": 0.5671875,
+      "person_overall": 0.61875,
+      "words": 328,
+      "overall": 715,
+      "activities": 387,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": true
+    },
+    {
+      "weights": [
+        0.25,
+        0.25,
+        0.0,
+        0.0,
+        0.25,
+        0.25,
+        0.0
+      ],
+      "criterion": 0.59609375,
+      "person_words": 0.5734375,
+      "person_overall": 0.6187499999999999,
+      "words": 332,
+      "overall": 715,
+      "activities": 383,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": true
+    },
+    {
+      "weights": [
+        0.25,
+        0.25,
+        0.0,
+        0.0,
+        0.5,
+        0.0,
+        0.0
+      ],
+      "criterion": 0.58671875,
+      "person_words": 0.559375,
+      "person_overall": 0.6140625,
+      "words": 326,
+      "overall": 711,
+      "activities": 385,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": true
+    },
+    {
+      "weights": [
+        0.25,
+        0.25,
+        0.0,
+        0.25,
+        0.0,
+        0.0,
+        0.25
+      ],
+      "criterion": 0.57578125,
+      "person_words": 0.54375,
+      "person_overall": 0.6078125000000001,
+      "words": 313,
+      "overall": 698,
+      "activities": 385,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.25,
+        0.25,
+        0.0,
+        0.25,
+        0.0,
+        0.25,
+        0.0
+      ],
+      "criterion": 0.589453125,
+      "person_words": 0.5625,
+      "person_overall": 0.61640625,
+      "words": 323,
+      "overall": 707,
+      "activities": 384,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": true
+    },
+    {
+      "weights": [
+        0.25,
+        0.25,
+        0.0,
+        0.25,
+        0.25,
+        0.0,
+        0.0
+      ],
+      "criterion": 0.5874999999999999,
+      "person_words": 0.553125,
+      "person_overall": 0.621875,
+      "words": 324,
+      "overall": 722,
+      "activities": 398,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": true
+    },
+    {
+      "weights": [
+        0.25,
+        0.25,
+        0.0,
+        0.5,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "criterion": 0.544140625,
+      "person_words": 0.5109375,
+      "person_overall": 0.57734375,
+      "words": 294,
+      "overall": 663,
+      "activities": 369,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.25,
+        0.25,
+        0.25,
+        0.0,
+        0.0,
+        0.0,
+        0.25
+      ],
+      "criterion": 0.5695312499999999,
+      "person_words": 0.5328124999999999,
+      "person_overall": 0.60625,
+      "words": 308,
+      "overall": 695,
+      "activities": 387,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.25,
+        0.25,
+        0.25,
+        0.0,
+        0.0,
+        0.25,
+        0.0
+      ],
+      "criterion": 0.583984375,
+      "person_words": 0.5531250000000001,
+      "person_overall": 0.61484375,
+      "words": 320,
+      "overall": 706,
+      "activities": 386,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": true
+    },
+    {
+      "weights": [
+        0.25,
+        0.25,
+        0.25,
+        0.0,
+        0.25,
+        0.0,
+        0.0
+      ],
+      "criterion": 0.576953125,
+      "person_words": 0.54375,
+      "person_overall": 0.61015625,
+      "words": 318,
+      "overall": 710,
+      "activities": 392,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "criterion": 0.56796875,
+      "person_words": 0.5296875000000001,
+      "person_overall": 0.60625,
+      "words": 306,
+      "overall": 696,
+      "activities": 390,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.25,
+        0.25,
+        0.5,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "criterion": 0.5550781250000001,
+      "person_words": 0.515625,
+      "person_overall": 0.5945312500000001,
+      "words": 299,
+      "overall": 684,
+      "activities": 385,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.25,
+        0.5,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.25
+      ],
+      "criterion": 0.58046875,
+      "person_words": 0.5562499999999999,
+      "person_overall": 0.6046875,
+      "words": 320,
+      "overall": 694,
+      "activities": 374,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.25,
+        0.5,
+        0.0,
+        0.0,
+        0.0,
+        0.25,
+        0.0
+      ],
+      "criterion": 0.5800781250000001,
+      "person_words": 0.5562500000000001,
+      "person_overall": 0.6039062500000001,
+      "words": 319,
+      "overall": 692,
+      "activities": 373,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.25,
+        0.5,
+        0.0,
+        0.0,
+        0.25,
+        0.0,
+        0.0
+      ],
+      "criterion": 0.596484375,
+      "person_words": 0.5703125,
+      "person_overall": 0.62265625,
+      "words": 329,
+      "overall": 718,
+      "activities": 389,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": true
+    },
+    {
+      "weights": [
+        0.25,
+        0.5,
+        0.0,
+        0.25,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "criterion": 0.566015625,
+      "person_words": 0.534375,
+      "person_overall": 0.59765625,
+      "words": 307,
+      "overall": 686,
+      "activities": 379,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.25,
+        0.5,
+        0.25,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "criterion": 0.57265625,
+      "person_words": 0.5390625,
+      "person_overall": 0.60625,
+      "words": 311,
+      "overall": 697,
+      "activities": 386,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.25,
+        0.75,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "criterion": 0.5687500000000001,
+      "person_words": 0.5484375,
+      "person_overall": 0.5890625,
+      "words": 315,
+      "overall": 676,
+      "activities": 361,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.5,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "criterion": 0.58203125,
+      "person_words": 0.5515625,
+      "person_overall": 0.6125,
+      "words": 319,
+      "overall": 703,
+      "activities": 384,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.5,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.25,
+        0.25
+      ],
+      "criterion": 0.589453125,
+      "person_words": 0.565625,
+      "person_overall": 0.61328125,
+      "words": 326,
+      "overall": 704,
+      "activities": 378,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.5,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "criterion": 0.57578125,
+      "person_words": 0.5546875,
+      "person_overall": 0.596875,
+      "words": 318,
+      "overall": 684,
+      "activities": 366,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.5,
+        0.0,
+        0.0,
+        0.0,
+        0.25,
+        0.0,
+        0.25
+      ],
+      "criterion": 0.604296875,
+      "person_words": 0.578125,
+      "person_overall": 0.63046875,
+      "words": 335,
+      "overall": 729,
+      "activities": 394,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": true
+    },
+    {
+      "weights": [
+        0.5,
+        0.0,
+        0.0,
+        0.0,
+        0.25,
+        0.25,
+        0.0
+      ],
+      "criterion": 0.587109375,
+      "person_words": 0.5609375,
+      "person_overall": 0.61328125,
+      "words": 324,
+      "overall": 705,
+      "activities": 381,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": true
+    },
+    {
+      "weights": [
+        0.5,
+        0.0,
+        0.0,
+        0.0,
+        0.5,
+        0.0,
+        0.0
+      ],
+      "criterion": 0.584765625,
+      "person_words": 0.5562499999999999,
+      "person_overall": 0.61328125,
+      "words": 324,
+      "overall": 709,
+      "activities": 385,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": true
+    },
+    {
+      "weights": [
+        0.5,
+        0.0,
+        0.0,
+        0.25,
+        0.0,
+        0.0,
+        0.25
+      ],
+      "criterion": 0.580078125,
+      "person_words": 0.546875,
+      "person_overall": 0.61328125,
+      "words": 315,
+      "overall": 704,
+      "activities": 389,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.5,
+        0.0,
+        0.0,
+        0.25,
+        0.0,
+        0.25,
+        0.0
+      ],
+      "criterion": 0.583203125,
+      "person_words": 0.5546875,
+      "person_overall": 0.61171875,
+      "words": 319,
+      "overall": 703,
+      "activities": 384,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.5,
+        0.0,
+        0.0,
+        0.25,
+        0.25,
+        0.0,
+        0.0
+      ],
+      "criterion": 0.59375,
+      "person_words": 0.5609375000000001,
+      "person_overall": 0.6265624999999999,
+      "words": 329,
+      "overall": 727,
+      "activities": 398,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": true
+    },
+    {
+      "weights": [
+        0.5,
+        0.0,
+        0.0,
+        0.5,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "criterion": 0.54375,
+      "person_words": 0.5046875000000001,
+      "person_overall": 0.5828125,
+      "words": 291,
+      "overall": 669,
+      "activities": 378,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.5,
+        0.0,
+        0.25,
+        0.0,
+        0.0,
+        0.0,
+        0.25
+      ],
+      "criterion": 0.575,
+      "person_words": 0.5390625,
+      "person_overall": 0.6109374999999999,
+      "words": 313,
+      "overall": 702,
+      "activities": 389,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.5,
+        0.0,
+        0.25,
+        0.0,
+        0.0,
+        0.25,
+        0.0
+      ],
+      "criterion": 0.5777343749999999,
+      "person_words": 0.5453125,
+      "person_overall": 0.61015625,
+      "words": 315,
+      "overall": 701,
+      "activities": 386,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.5,
+        0.0,
+        0.25,
+        0.0,
+        0.25,
+        0.0,
+        0.0
+      ],
+      "criterion": 0.581640625,
+      "person_words": 0.55,
+      "person_overall": 0.61328125,
+      "words": 321,
+      "overall": 712,
+      "activities": 391,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": true
+    },
+    {
+      "weights": [
+        0.5,
+        0.0,
+        0.25,
+        0.25,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "criterion": 0.560546875,
+      "person_words": 0.51875,
+      "person_overall": 0.60234375,
+      "words": 300,
+      "overall": 692,
+      "activities": 392,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.5,
+        0.0,
+        0.5,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "criterion": 0.557421875,
+      "person_words": 0.5171875,
+      "person_overall": 0.59765625,
+      "words": 299,
+      "overall": 685,
+      "activities": 386,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.5,
+        0.25,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.25
+      ],
+      "criterion": 0.5867187500000001,
+      "person_words": 0.5609375000000001,
+      "person_overall": 0.6125,
+      "words": 323,
+      "overall": 703,
+      "activities": 380,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.5,
+        0.25,
+        0.0,
+        0.0,
+        0.0,
+        0.25,
+        0.0
+      ],
+      "criterion": 0.58984375,
+      "person_words": 0.565625,
+      "person_overall": 0.6140625,
+      "words": 325,
+      "overall": 704,
+      "activities": 379,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.5,
+        0.25,
+        0.0,
+        0.0,
+        0.25,
+        0.0,
+        0.0
+      ],
+      "criterion": 0.595703125,
+      "person_words": 0.5703125,
+      "person_overall": 0.62109375,
+      "words": 330,
+      "overall": 718,
+      "activities": 388,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": true
+    },
+    {
+      "weights": [
+        0.5,
+        0.25,
+        0.0,
+        0.25,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "criterion": 0.5746093750000001,
+      "person_words": 0.5421875,
+      "person_overall": 0.60703125,
+      "words": 313,
+      "overall": 698,
+      "activities": 385,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.5,
+        0.25,
+        0.25,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "criterion": 0.57109375,
+      "person_words": 0.5359375,
+      "person_overall": 0.60625,
+      "words": 310,
+      "overall": 696,
+      "activities": 386,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.5,
+        0.5,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "criterion": 0.5765625,
+      "person_words": 0.5515625,
+      "person_overall": 0.6015625,
+      "words": 318,
+      "overall": 691,
+      "activities": 373,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.75,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.25
+      ],
+      "criterion": 0.583984375,
+      "person_words": 0.5531250000000001,
+      "person_overall": 0.61484375,
+      "words": 320,
+      "overall": 705,
+      "activities": 385,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": true
+    },
+    {
+      "weights": [
+        0.75,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.25,
+        0.0
+      ],
+      "criterion": 0.594921875,
+      "person_words": 0.5718750000000001,
+      "person_overall": 0.61796875,
+      "words": 329,
+      "overall": 709,
+      "activities": 380,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": true
+    },
+    {
+      "weights": [
+        0.75,
+        0.0,
+        0.0,
+        0.0,
+        0.25,
+        0.0,
+        0.0
+      ],
+      "criterion": 0.60078125,
+      "person_words": 0.5734375,
+      "person_overall": 0.628125,
+      "words": 332,
+      "overall": 726,
+      "activities": 394,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": true
+    },
+    {
+      "weights": [
+        0.75,
+        0.0,
+        0.0,
+        0.25,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "criterion": 0.57734375,
+      "person_words": 0.5453125,
+      "person_overall": 0.609375,
+      "words": 314,
+      "overall": 700,
+      "activities": 386,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.75,
+        0.0,
+        0.25,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "criterion": 0.574609375,
+      "person_words": 0.5390625,
+      "person_overall": 0.61015625,
+      "words": 313,
+      "overall": 701,
+      "activities": 388,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": false
+    },
+    {
+      "weights": [
+        0.75,
+        0.25,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "criterion": 0.591015625,
+      "person_words": 0.565625,
+      "person_overall": 0.61640625,
+      "words": 325,
+      "overall": 706,
+      "activities": 381,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": true
+    },
+    {
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "criterion": 0.5824218750000001,
+      "person_words": 0.5515625000000001,
+      "person_overall": 0.61328125,
+      "words": 320,
+      "overall": 705,
+      "activities": 385,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": true
+    },
+    {
+      "weights": [
+        0.14285714285714285,
+        0.14285714285714285,
+        0.14285714285714285,
+        0.14285714285714285,
+        0.14285714285714285,
+        0.14285714285714285,
+        0.14285714285714285
+      ],
+      "criterion": 0.590234375,
+      "person_words": 0.5609375,
+      "person_overall": 0.61953125,
+      "words": 327,
+      "overall": 717,
+      "activities": 390,
+      "n_words": 560,
+      "n_all": 1120,
+      "allowed": true
+    }
+  ],
+  "stability": [
+    {
+      "held_group": [
+        "richard",
+        "yixuan"
+      ],
+      "weights": [
+        0.5,
+        0.0,
+        0.0,
+        0.0,
+        0.25,
+        0.0,
+        0.25
+      ],
+      "held": {
+        "criterion": 0.5640625,
+        "person_words": 0.5125,
+        "person_overall": 0.6156250000000001,
+        "words": 82,
+        "overall": 197,
+        "activities": 115,
+        "n_words": 160,
+        "n_all": 320
+      },
+      "baseline": {
+        "criterion": 0.5515625,
+        "person_words": 0.49375,
+        "person_overall": 0.609375,
+        "words": 79,
+        "overall": 195,
+        "activities": 116,
+        "n_words": 160,
+        "n_all": 320
+      }
+    },
+    {
+      "held_group": [
+        "jacob",
+        "jerry"
+      ],
+      "weights": [
+        0.75,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.25,
+        0.0
+      ],
+      "held": {
+        "criterion": 0.628125,
+        "person_words": 0.6125,
+        "person_overall": 0.64375,
+        "words": 98,
+        "overall": 206,
+        "activities": 108,
+        "n_words": 160,
+        "n_all": 320
+      },
+      "baseline": {
+        "criterion": 0.625,
+        "person_words": 0.6125,
+        "person_overall": 0.6375,
+        "words": 98,
+        "overall": 204,
+        "activities": 106,
+        "n_words": 160,
+        "n_all": 320
+      }
+    },
+    {
+      "held_group": [
+        "fiona",
+        "harry"
+      ],
+      "weights": [
+        0.5,
+        0.0,
+        0.0,
+        0.0,
+        0.25,
+        0.0,
+        0.25
+      ],
+      "held": {
+        "criterion": 0.4625,
+        "person_words": 0.4375,
+        "person_overall": 0.4875,
+        "words": 35,
+        "overall": 78,
+        "activities": 43,
+        "n_words": 80,
+        "n_all": 160
+      },
+      "baseline": {
+        "criterion": 0.45625,
+        "person_words": 0.4125,
+        "person_overall": 0.5,
+        "words": 33,
+        "overall": 80,
+        "activities": 47,
+        "n_words": 80,
+        "n_all": 160
+      }
+    },
+    {
+      "held_group": [
+        "chris",
+        "claire"
+      ],
+      "weights": [
+        0.5,
+        0.0,
+        0.0,
+        0.0,
+        0.25,
+        0.0,
+        0.25
+      ],
+      "held": {
+        "criterion": 0.7078125,
+        "person_words": 0.69375,
+        "person_overall": 0.721875,
+        "words": 111,
+        "overall": 231,
+        "activities": 120,
+        "n_words": 160,
+        "n_all": 320
+      },
+      "baseline": {
+        "criterion": 0.696875,
+        "person_words": 0.6875,
+        "person_overall": 0.70625,
+        "words": 110,
+        "overall": 226,
+        "activities": 116,
+        "n_words": 160,
+        "n_all": 320
+      }
+    }
+  ]
+}

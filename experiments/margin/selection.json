@@ -1,0 +1,1070 @@
+{
+  "chosen": {
+    "config": {
+      "aligned": 0.0,
+      "family": "ridge",
+      "deviation": 0.0,
+      "regularization": 0.12,
+      "hierarchy": 0.0
+    },
+    "standalone": 0.555859375,
+    "word": 310,
+    "overall": 654,
+    "criterion": 0.591015625
+  },
+  "candidates": [
+    {
+      "config": {
+        "aligned": 0.0,
+        "family": "ridge",
+        "deviation": 0.0,
+        "regularization": 0.02,
+        "hierarchy": 0.0
+      },
+      "standalone": 0.5589843750000001,
+      "word": 314,
+      "overall": 650,
+      "criterion": 0.58828125
+    },
+    {
+      "config": {
+        "aligned": 0.0,
+        "family": "ridge",
+        "deviation": 0.0,
+        "regularization": 0.12,
+        "hierarchy": 0.0
+      },
+      "standalone": 0.555859375,
+      "word": 310,
+      "overall": 654,
+      "criterion": 0.591015625
+    },
+    {
+      "config": {
+        "aligned": 0.0,
+        "family": "ridge",
+        "deviation": 0.0,
+        "regularization": 0.7,
+        "hierarchy": 0.0
+      },
+      "standalone": 0.532421875,
+      "word": 297,
+      "overall": 624,
+      "criterion": 0.58125
+    },
+    {
+      "config": {
+        "aligned": 0.0,
+        "family": "ridge",
+        "deviation": 0.4,
+        "regularization": 0.02,
+        "hierarchy": 0.0
+      },
+      "standalone": 0.51328125,
+      "word": 279,
+      "overall": 629,
+      "criterion": 0.5796874999999999
+    },
+    {
+      "config": {
+        "aligned": 0.0,
+        "family": "ridge",
+        "deviation": 0.4,
+        "regularization": 0.12,
+        "hierarchy": 0.0
+      },
+      "standalone": 0.512890625,
+      "word": 276,
+      "overall": 629,
+      "criterion": 0.5769531250000001
+    },
+    {
+      "config": {
+        "aligned": 0.0,
+        "family": "ridge",
+        "deviation": 0.4,
+        "regularization": 0.7,
+        "hierarchy": 0.0
+      },
+      "standalone": 0.4984375,
+      "word": 268,
+      "overall": 605,
+      "criterion": 0.575
+    },
+    {
+      "config": {
+        "aligned": 0.0,
+        "family": "ridge",
+        "deviation": 1.5,
+        "regularization": 0.02,
+        "hierarchy": 0.0
+      },
+      "standalone": 0.45703125,
+      "word": 242,
+      "overall": 571,
+      "criterion": 0.5703125
+    },
+    {
+      "config": {
+        "aligned": 0.0,
+        "family": "ridge",
+        "deviation": 1.5,
+        "regularization": 0.12,
+        "hierarchy": 0.0
+      },
+      "standalone": 0.45781249999999996,
+      "word": 243,
+      "overall": 571,
+      "criterion": 0.569140625
+    },
+    {
+      "config": {
+        "aligned": 0.0,
+        "family": "ridge",
+        "deviation": 1.5,
+        "regularization": 0.7,
+        "hierarchy": 0.0
+      },
+      "standalone": 0.45234375,
+      "word": 239,
+      "overall": 560,
+      "criterion": 0.57109375
+    },
+    {
+      "config": {
+        "aligned": 0.0,
+        "family": "pairwise",
+        "deviation": 0.0,
+        "regularization": 1.0,
+        "hierarchy": 0.0
+      },
+      "standalone": 0.47109375,
+      "word": 264,
+      "overall": 550,
+      "criterion": 0.5796875
+    },
+    {
+      "config": {
+        "aligned": 0.0,
+        "family": "pairwise",
+        "deviation": 0.0,
+        "regularization": 1.0,
+        "hierarchy": 0.5
+      },
+      "standalone": 0.46601562500000004,
+      "word": 257,
+      "overall": 546,
+      "criterion": 0.578515625
+    },
+    {
+      "config": {
+        "aligned": 0.0,
+        "family": "pairwise",
+        "deviation": 0.0,
+        "regularization": 5.0,
+        "hierarchy": 0.0
+      },
+      "standalone": 0.528125,
+      "word": 295,
+      "overall": 605,
+      "criterion": 0.5890625
+    },
+    {
+      "config": {
+        "aligned": 0.0,
+        "family": "pairwise",
+        "deviation": 0.0,
+        "regularization": 5.0,
+        "hierarchy": 0.5
+      },
+      "standalone": 0.5218750000000001,
+      "word": 291,
+      "overall": 608,
+      "criterion": 0.5859375
+    },
+    {
+      "config": {
+        "aligned": 0.0,
+        "family": "pairwise",
+        "deviation": 0.0,
+        "regularization": 25.0,
+        "hierarchy": 0.0
+      },
+      "standalone": 0.52265625,
+      "word": 291,
+      "overall": 602,
+      "criterion": 0.587890625
+    },
+    {
+      "config": {
+        "aligned": 0.0,
+        "family": "pairwise",
+        "deviation": 0.0,
+        "regularization": 25.0,
+        "hierarchy": 0.5
+      },
+      "standalone": 0.51171875,
+      "word": 284,
+      "overall": 599,
+      "criterion": 0.5824218750000001
+    },
+    {
+      "config": {
+        "aligned": 0.0,
+        "family": "pairwise",
+        "deviation": 0.4,
+        "regularization": 1.0,
+        "hierarchy": 0.0
+      },
+      "standalone": 0.46484375,
+      "word": 256,
+      "overall": 544,
+      "criterion": 0.57734375
+    },
+    {
+      "config": {
+        "aligned": 0.0,
+        "family": "pairwise",
+        "deviation": 0.4,
+        "regularization": 1.0,
+        "hierarchy": 0.5
+      },
+      "standalone": 0.468359375,
+      "word": 258,
+      "overall": 555,
+      "criterion": 0.569921875
+    },
+    {
+      "config": {
+        "aligned": 0.0,
+        "family": "pairwise",
+        "deviation": 0.4,
+        "regularization": 5.0,
+        "hierarchy": 0.0
+      },
+      "standalone": 0.48671875,
+      "word": 268,
+      "overall": 573,
+      "criterion": 0.58828125
+    },
+    {
+      "config": {
+        "aligned": 0.0,
+        "family": "pairwise",
+        "deviation": 0.4,
+        "regularization": 5.0,
+        "hierarchy": 0.5
+      },
+      "standalone": 0.49414062499999994,
+      "word": 269,
+      "overall": 586,
+      "criterion": 0.5816406249999999
+    },
+    {
+      "config": {
+        "aligned": 0.0,
+        "family": "pairwise",
+        "deviation": 0.4,
+        "regularization": 25.0,
+        "hierarchy": 0.0
+      },
+      "standalone": 0.48671875,
+      "word": 268,
+      "overall": 573,
+      "criterion": 0.58828125
+    },
+    {
+      "config": {
+        "aligned": 0.0,
+        "family": "pairwise",
+        "deviation": 0.4,
+        "regularization": 25.0,
+        "hierarchy": 0.5
+      },
+      "standalone": 0.49414062499999994,
+      "word": 269,
+      "overall": 586,
+      "criterion": 0.5816406249999999
+    },
+    {
+      "config": {
+        "aligned": 0.0,
+        "family": "pairwise",
+        "deviation": 1.5,
+        "regularization": 1.0,
+        "hierarchy": 0.0
+      },
+      "standalone": 0.44609375,
+      "word": 237,
+      "overall": 541,
+      "criterion": 0.580078125
+    },
+    {
+      "config": {
+        "aligned": 0.0,
+        "family": "pairwise",
+        "deviation": 1.5,
+        "regularization": 1.0,
+        "hierarchy": 0.5
+      },
+      "standalone": 0.43515625,
+      "word": 229,
+      "overall": 538,
+      "criterion": 0.576171875
+    },
+    {
+      "config": {
+        "aligned": 0.0,
+        "family": "pairwise",
+        "deviation": 1.5,
+        "regularization": 5.0,
+        "hierarchy": 0.0
+      },
+      "standalone": 0.447265625,
+      "word": 237,
+      "overall": 547,
+      "criterion": 0.580078125
+    },
+    {
+      "config": {
+        "aligned": 0.0,
+        "family": "pairwise",
+        "deviation": 1.5,
+        "regularization": 5.0,
+        "hierarchy": 0.5
+      },
+      "standalone": 0.44375,
+      "word": 234,
+      "overall": 543,
+      "criterion": 0.576171875
+    },
+    {
+      "config": {
+        "aligned": 0.0,
+        "family": "pairwise",
+        "deviation": 1.5,
+        "regularization": 25.0,
+        "hierarchy": 0.0
+      },
+      "standalone": 0.447265625,
+      "word": 237,
+      "overall": 547,
+      "criterion": 0.580078125
+    },
+    {
+      "config": {
+        "aligned": 0.0,
+        "family": "pairwise",
+        "deviation": 1.5,
+        "regularization": 25.0,
+        "hierarchy": 0.5
+      },
+      "standalone": 0.44375,
+      "word": 234,
+      "overall": 543,
+      "criterion": 0.576171875
+    },
+    {
+      "config": {
+        "aligned": 0.5,
+        "family": "ridge",
+        "deviation": 0.0,
+        "regularization": 0.02,
+        "hierarchy": 0.0
+      },
+      "standalone": 0.583203125,
+      "word": 314,
+      "overall": 700,
+      "criterion": 0.58359375
+    },
+    {
+      "config": {
+        "aligned": 0.5,
+        "family": "ridge",
+        "deviation": 0.0,
+        "regularization": 0.12,
+        "hierarchy": 0.0
+      },
+      "standalone": 0.572265625,
+      "word": 305,
+      "overall": 693,
+      "criterion": 0.578515625
+    },
+    {
+      "config": {
+        "aligned": 0.5,
+        "family": "ridge",
+        "deviation": 0.0,
+        "regularization": 0.7,
+        "hierarchy": 0.0
+      },
+      "standalone": 0.540625,
+      "word": 284,
+      "overall": 674,
+      "criterion": 0.569140625
+    },
+    {
+      "config": {
+        "aligned": 0.5,
+        "family": "ridge",
+        "deviation": 0.4,
+        "regularization": 0.02,
+        "hierarchy": 0.0
+      },
+      "standalone": 0.543359375,
+      "word": 287,
+      "overall": 674,
+      "criterion": 0.5746093750000001
+    },
+    {
+      "config": {
+        "aligned": 0.5,
+        "family": "ridge",
+        "deviation": 0.4,
+        "regularization": 0.12,
+        "hierarchy": 0.0
+      },
+      "standalone": 0.54296875,
+      "word": 286,
+      "overall": 677,
+      "criterion": 0.5710937500000001
+    },
+    {
+      "config": {
+        "aligned": 0.5,
+        "family": "ridge",
+        "deviation": 0.4,
+        "regularization": 0.7,
+        "hierarchy": 0.0
+      },
+      "standalone": 0.5140625,
+      "word": 267,
+      "overall": 654,
+      "criterion": 0.56640625
+    },
+    {
+      "config": {
+        "aligned": 0.5,
+        "family": "ridge",
+        "deviation": 1.5,
+        "regularization": 0.02,
+        "hierarchy": 0.0
+      },
+      "standalone": 0.4546875,
+      "word": 235,
+      "overall": 597,
+      "criterion": 0.5734375
+    },
+    {
+      "config": {
+        "aligned": 0.5,
+        "family": "ridge",
+        "deviation": 1.5,
+        "regularization": 0.12,
+        "hierarchy": 0.0
+      },
+      "standalone": 0.451171875,
+      "word": 233,
+      "overall": 592,
+      "criterion": 0.572265625
+    },
+    {
+      "config": {
+        "aligned": 0.5,
+        "family": "ridge",
+        "deviation": 1.5,
+        "regularization": 0.7,
+        "hierarchy": 0.0
+      },
+      "standalone": 0.442578125,
+      "word": 227,
+      "overall": 582,
+      "criterion": 0.5679687499999999
+    },
+    {
+      "config": {
+        "aligned": 0.5,
+        "family": "pairwise",
+        "deviation": 0.0,
+        "regularization": 1.0,
+        "hierarchy": 0.0
+      },
+      "standalone": 0.478125,
+      "word": 250,
+      "overall": 602,
+      "criterion": 0.57734375
+    },
+    {
+      "config": {
+        "aligned": 0.5,
+        "family": "pairwise",
+        "deviation": 0.0,
+        "regularization": 1.0,
+        "hierarchy": 0.5
+      },
+      "standalone": 0.484375,
+      "word": 255,
+      "overall": 606,
+      "criterion": 0.572265625
+    },
+    {
+      "config": {
+        "aligned": 0.5,
+        "family": "pairwise",
+        "deviation": 0.0,
+        "regularization": 5.0,
+        "hierarchy": 0.0
+      },
+      "standalone": 0.54296875,
+      "word": 293,
+      "overall": 665,
+      "criterion": 0.57734375
+    },
+    {
+      "config": {
+        "aligned": 0.5,
+        "family": "pairwise",
+        "deviation": 0.0,
+        "regularization": 5.0,
+        "hierarchy": 0.5
+      },
+      "standalone": 0.537109375,
+      "word": 288,
+      "overall": 661,
+      "criterion": 0.580859375
+    },
+    {
+      "config": {
+        "aligned": 0.5,
+        "family": "pairwise",
+        "deviation": 0.0,
+        "regularization": 25.0,
+        "hierarchy": 0.0
+      },
+      "standalone": 0.53828125,
+      "word": 287,
+      "overall": 657,
+      "criterion": 0.582421875
+    },
+    {
+      "config": {
+        "aligned": 0.5,
+        "family": "pairwise",
+        "deviation": 0.0,
+        "regularization": 25.0,
+        "hierarchy": 0.5
+      },
+      "standalone": 0.5445312500000001,
+      "word": 289,
+      "overall": 665,
+      "criterion": 0.5843750000000001
+    },
+    {
+      "config": {
+        "aligned": 0.5,
+        "family": "pairwise",
+        "deviation": 0.4,
+        "regularization": 1.0,
+        "hierarchy": 0.0
+      },
+      "standalone": 0.48046875,
+      "word": 250,
+      "overall": 610,
+      "criterion": 0.57734375
+    },
+    {
+      "config": {
+        "aligned": 0.5,
+        "family": "pairwise",
+        "deviation": 0.4,
+        "regularization": 1.0,
+        "hierarchy": 0.5
+      },
+      "standalone": 0.481640625,
+      "word": 249,
+      "overall": 610,
+      "criterion": 0.5734375
+    },
+    {
+      "config": {
+        "aligned": 0.5,
+        "family": "pairwise",
+        "deviation": 0.4,
+        "regularization": 5.0,
+        "hierarchy": 0.0
+      },
+      "standalone": 0.52421875,
+      "word": 279,
+      "overall": 645,
+      "criterion": 0.580859375
+    },
+    {
+      "config": {
+        "aligned": 0.5,
+        "family": "pairwise",
+        "deviation": 0.4,
+        "regularization": 5.0,
+        "hierarchy": 0.5
+      },
+      "standalone": 0.514453125,
+      "word": 268,
+      "overall": 644,
+      "criterion": 0.5785156249999999
+    },
+    {
+      "config": {
+        "aligned": 0.5,
+        "family": "pairwise",
+        "deviation": 0.4,
+        "regularization": 25.0,
+        "hierarchy": 0.0
+      },
+      "standalone": 0.525390625,
+      "word": 280,
+      "overall": 646,
+      "criterion": 0.580859375
+    },
+    {
+      "config": {
+        "aligned": 0.5,
+        "family": "pairwise",
+        "deviation": 0.4,
+        "regularization": 25.0,
+        "hierarchy": 0.5
+      },
+      "standalone": 0.519140625,
+      "word": 272,
+      "overall": 648,
+      "criterion": 0.5785156249999999
+    },
+    {
+      "config": {
+        "aligned": 0.5,
+        "family": "pairwise",
+        "deviation": 1.5,
+        "regularization": 1.0,
+        "hierarchy": 0.0
+      },
+      "standalone": 0.46953125,
+      "word": 252,
+      "overall": 584,
+      "criterion": 0.5785156250000001
+    },
+    {
+      "config": {
+        "aligned": 0.5,
+        "family": "pairwise",
+        "deviation": 1.5,
+        "regularization": 1.0,
+        "hierarchy": 0.5
+      },
+      "standalone": 0.46914062500000003,
+      "word": 245,
+      "overall": 593,
+      "criterion": 0.576953125
+    },
+    {
+      "config": {
+        "aligned": 0.5,
+        "family": "pairwise",
+        "deviation": 1.5,
+        "regularization": 5.0,
+        "hierarchy": 0.0
+      },
+      "standalone": 0.48125,
+      "word": 259,
+      "overall": 593,
+      "criterion": 0.5796874999999999
+    },
+    {
+      "config": {
+        "aligned": 0.5,
+        "family": "pairwise",
+        "deviation": 1.5,
+        "regularization": 5.0,
+        "hierarchy": 0.5
+      },
+      "standalone": 0.48867187500000003,
+      "word": 259,
+      "overall": 609,
+      "criterion": 0.5792968749999999
+    },
+    {
+      "config": {
+        "aligned": 0.5,
+        "family": "pairwise",
+        "deviation": 1.5,
+        "regularization": 25.0,
+        "hierarchy": 0.0
+      },
+      "standalone": 0.48125,
+      "word": 259,
+      "overall": 593,
+      "criterion": 0.5796874999999999
+    },
+    {
+      "config": {
+        "aligned": 0.5,
+        "family": "pairwise",
+        "deviation": 1.5,
+        "regularization": 25.0,
+        "hierarchy": 0.5
+      },
+      "standalone": 0.48984375,
+      "word": 260,
+      "overall": 610,
+      "criterion": 0.5792968749999999
+    },
+    {
+      "config": {
+        "aligned": 1.0,
+        "family": "ridge",
+        "deviation": 0.0,
+        "regularization": 0.02,
+        "hierarchy": 0.0
+      },
+      "standalone": 0.55546875,
+      "word": 304,
+      "overall": 665,
+      "criterion": 0.5640624999999999
+    },
+    {
+      "config": {
+        "aligned": 1.0,
+        "family": "ridge",
+        "deviation": 0.0,
+        "regularization": 0.12,
+        "hierarchy": 0.0
+      },
+      "standalone": 0.56875,
+      "word": 310,
+      "overall": 681,
+      "criterion": 0.567578125
+    },
+    {
+      "config": {
+        "aligned": 1.0,
+        "family": "ridge",
+        "deviation": 0.0,
+        "regularization": 0.7,
+        "hierarchy": 0.0
+      },
+      "standalone": 0.5269531250000001,
+      "word": 276,
+      "overall": 653,
+      "criterion": 0.567578125
+    },
+    {
+      "config": {
+        "aligned": 1.0,
+        "family": "ridge",
+        "deviation": 0.4,
+        "regularization": 0.02,
+        "hierarchy": 0.0
+      },
+      "standalone": 0.516796875,
+      "word": 275,
+      "overall": 645,
+      "criterion": 0.56171875
+    },
+    {
+      "config": {
+        "aligned": 1.0,
+        "family": "ridge",
+        "deviation": 0.4,
+        "regularization": 0.12,
+        "hierarchy": 0.0
+      },
+      "standalone": 0.51171875,
+      "word": 267,
+      "overall": 643,
+      "criterion": 0.561328125
+    },
+    {
+      "config": {
+        "aligned": 1.0,
+        "family": "ridge",
+        "deviation": 0.4,
+        "regularization": 0.7,
+        "hierarchy": 0.0
+      },
+      "standalone": 0.48124999999999996,
+      "word": 246,
+      "overall": 628,
+      "criterion": 0.56484375
+    },
+    {
+      "config": {
+        "aligned": 1.0,
+        "family": "ridge",
+        "deviation": 1.5,
+        "regularization": 0.02,
+        "hierarchy": 0.0
+      },
+      "standalone": 0.415234375,
+      "word": 217,
+      "overall": 555,
+      "criterion": 0.55859375
+    },
+    {
+      "config": {
+        "aligned": 1.0,
+        "family": "ridge",
+        "deviation": 1.5,
+        "regularization": 0.12,
+        "hierarchy": 0.0
+      },
+      "standalone": 0.42304687499999993,
+      "word": 220,
+      "overall": 565,
+      "criterion": 0.558203125
+    },
+    {
+      "config": {
+        "aligned": 1.0,
+        "family": "ridge",
+        "deviation": 1.5,
+        "regularization": 0.7,
+        "hierarchy": 0.0
+      },
+      "standalone": 0.425390625,
+      "word": 218,
+      "overall": 572,
+      "criterion": 0.565625
+    },
+    {
+      "config": {
+        "aligned": 1.0,
+        "family": "pairwise",
+        "deviation": 0.0,
+        "regularization": 1.0,
+        "hierarchy": 0.0
+      },
+      "standalone": 0.453125,
+      "word": 235,
+      "overall": 582,
+      "criterion": 0.575
+    },
+    {
+      "config": {
+        "aligned": 1.0,
+        "family": "pairwise",
+        "deviation": 0.0,
+        "regularization": 1.0,
+        "hierarchy": 0.5
+      },
+      "standalone": 0.443359375,
+      "word": 230,
+      "overall": 575,
+      "criterion": 0.57578125
+    },
+    {
+      "config": {
+        "aligned": 1.0,
+        "family": "pairwise",
+        "deviation": 0.0,
+        "regularization": 5.0,
+        "hierarchy": 0.0
+      },
+      "standalone": 0.5113281249999999,
+      "word": 276,
+      "overall": 640,
+      "criterion": 0.578125
+    },
+    {
+      "config": {
+        "aligned": 1.0,
+        "family": "pairwise",
+        "deviation": 0.0,
+        "regularization": 5.0,
+        "hierarchy": 0.5
+      },
+      "standalone": 0.510546875,
+      "word": 274,
+      "overall": 638,
+      "criterion": 0.5765625000000001
+    },
+    {
+      "config": {
+        "aligned": 1.0,
+        "family": "pairwise",
+        "deviation": 0.0,
+        "regularization": 25.0,
+        "hierarchy": 0.0
+      },
+      "standalone": 0.521875,
+      "word": 280,
+      "overall": 631,
+      "criterion": 0.583984375
+    },
+    {
+      "config": {
+        "aligned": 1.0,
+        "family": "pairwise",
+        "deviation": 0.0,
+        "regularization": 25.0,
+        "hierarchy": 0.5
+      },
+      "standalone": 0.509765625,
+      "word": 273,
+      "overall": 625,
+      "criterion": 0.584765625
+    },
+    {
+      "config": {
+        "aligned": 1.0,
+        "family": "pairwise",
+        "deviation": 0.4,
+        "regularization": 1.0,
+        "hierarchy": 0.0
+      },
+      "standalone": 0.45117187499999994,
+      "word": 234,
+      "overall": 580,
+      "criterion": 0.5812499999999999
+    },
+    {
+      "config": {
+        "aligned": 1.0,
+        "family": "pairwise",
+        "deviation": 0.4,
+        "regularization": 1.0,
+        "hierarchy": 0.5
+      },
+      "standalone": 0.439453125,
+      "word": 227,
+      "overall": 568,
+      "criterion": 0.583984375
+    },
+    {
+      "config": {
+        "aligned": 1.0,
+        "family": "pairwise",
+        "deviation": 0.4,
+        "regularization": 5.0,
+        "hierarchy": 0.0
+      },
+      "standalone": 0.501171875,
+      "word": 271,
+      "overall": 630,
+      "criterion": 0.5796875
+    },
+    {
+      "config": {
+        "aligned": 1.0,
+        "family": "pairwise",
+        "deviation": 0.4,
+        "regularization": 5.0,
+        "hierarchy": 0.5
+      },
+      "standalone": 0.494140625,
+      "word": 263,
+      "overall": 624,
+      "criterion": 0.5804687500000001
+    },
+    {
+      "config": {
+        "aligned": 1.0,
+        "family": "pairwise",
+        "deviation": 0.4,
+        "regularization": 25.0,
+        "hierarchy": 0.0
+      },
+      "standalone": 0.516015625,
+      "word": 281,
+      "overall": 628,
+      "criterion": 0.578125
+    },
+    {
+      "config": {
+        "aligned": 1.0,
+        "family": "pairwise",
+        "deviation": 0.4,
+        "regularization": 25.0,
+        "hierarchy": 0.5
+      },
+      "standalone": 0.50390625,
+      "word": 269,
+      "overall": 624,
+      "criterion": 0.5824218750000001
+    },
+    {
+      "config": {
+        "aligned": 1.0,
+        "family": "pairwise",
+        "deviation": 1.5,
+        "regularization": 1.0,
+        "hierarchy": 0.0
+      },
+      "standalone": 0.44765625,
+      "word": 247,
+      "overall": 558,
+      "criterion": 0.577734375
+    },
+    {
+      "config": {
+        "aligned": 1.0,
+        "family": "pairwise",
+        "deviation": 1.5,
+        "regularization": 1.0,
+        "hierarchy": 0.5
+      },
+      "standalone": 0.44296875,
+      "word": 240,
+      "overall": 561,
+      "criterion": 0.577734375
+    },
+    {
+      "config": {
+        "aligned": 1.0,
+        "family": "pairwise",
+        "deviation": 1.5,
+        "regularization": 5.0,
+        "hierarchy": 0.0
+      },
+      "standalone": 0.46406250000000004,
+      "word": 260,
+      "overall": 568,
+      "criterion": 0.580859375
+    },
+    {
+      "config": {
+        "aligned": 1.0,
+        "family": "pairwise",
+        "deviation": 1.5,
+        "regularization": 5.0,
+        "hierarchy": 0.5
+      },
+      "standalone": 0.4625,
+      "word": 255,
+      "overall": 578,
+      "criterion": 0.579296875
+    },
+    {
+      "config": {
+        "aligned": 1.0,
+        "family": "pairwise",
+        "deviation": 1.5,
+        "regularization": 25.0,
+        "hierarchy": 0.0
+      },
+      "standalone": 0.4625,
+      "word": 259,
+      "overall": 568,
+      "criterion": 0.583984375
+    },
+    {
+      "config": {
+        "aligned": 1.0,
+        "family": "pairwise",
+        "deviation": 1.5,
+        "regularization": 25.0,
+        "hierarchy": 0.5
+      },
+      "standalone": 0.454296875,
+      "word": 250,
+      "overall": 573,
+      "criterion": 0.5796875
+    }
+  ]
+}

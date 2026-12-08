@@ -1,0 +1,596 @@
+[
+  {
+    "source": "subspace",
+    "weights": [
+      0.5,
+      0.15,
+      0.35
+    ],
+    "gamma": 0.4,
+    "reg": 0.08,
+    "head_weight": 0.25,
+    "word": 0.5464285714285714,
+    "overall": 0.6178571428571429,
+    "person_word": 0.53125,
+    "person_all": 0.6039062500000001,
+    "objective": 0.567578125
+  },
+  {
+    "source": "subspace",
+    "weights": [
+      0.2,
+      0.1,
+      0.7
+    ],
+    "gamma": 0.45,
+    "reg": 0.3,
+    "head_weight": 0.25,
+    "word": 0.55,
+    "overall": 0.61875,
+    "person_word": 0.53125,
+    "person_all": 0.6031249999999999,
+    "objective": 0.5671875
+  },
+  {
+    "source": "subspace",
+    "weights": [
+      0.5,
+      0.15,
+      0.35
+    ],
+    "gamma": 1.2,
+    "reg": 0.04,
+    "head_weight": 0.25,
+    "word": 0.5428571428571428,
+    "overall": 0.6178571428571429,
+    "person_word": 0.5281250000000001,
+    "person_all": 0.6039062500000001,
+    "objective": 0.5660156250000001
+  },
+  {
+    "source": "subspace",
+    "weights": [
+      0.2,
+      0.1,
+      0.7
+    ],
+    "gamma": 0.4,
+    "reg": 0.08,
+    "head_weight": 0.25,
+    "word": 0.5482142857142858,
+    "overall": 0.6178571428571429,
+    "person_word": 0.5296875000000001,
+    "person_all": 0.60234375,
+    "objective": 0.566015625
+  },
+  {
+    "source": "subspace",
+    "weights": [
+      0.2,
+      0.1,
+      0.7
+    ],
+    "gamma": 1.2,
+    "reg": 0.04,
+    "head_weight": 0.25,
+    "word": 0.5428571428571428,
+    "overall": 0.6178571428571429,
+    "person_word": 0.528125,
+    "person_all": 0.60390625,
+    "objective": 0.5660156249999999
+  },
+  {
+    "source": "subspace",
+    "weights": [
+      0.5,
+      0.15,
+      0.35
+    ],
+    "gamma": 0.45,
+    "reg": 0.3,
+    "head_weight": 0.25,
+    "word": 0.5446428571428571,
+    "overall": 0.6160714285714286,
+    "person_word": 0.528125,
+    "person_all": 0.6015625,
+    "objective": 0.56484375
+  },
+  {
+    "source": "subspace",
+    "weights": [
+      0.2,
+      0.1,
+      0.7
+    ],
+    "gamma": 0.45,
+    "reg": 0.3,
+    "head_weight": 0.5,
+    "word": 0.5392857142857143,
+    "overall": 0.6160714285714286,
+    "person_word": 0.5234375,
+    "person_all": 0.6015625,
+    "objective": 0.5625
+  },
+  {
+    "source": "subspace",
+    "weights": [
+      0.5,
+      0.15,
+      0.35
+    ],
+    "gamma": 0.4,
+    "reg": 0.08,
+    "head_weight": 0.5,
+    "word": 0.5375,
+    "overall": 0.6125,
+    "person_word": 0.5234375,
+    "person_all": 0.59921875,
+    "objective": 0.561328125
+  },
+  {
+    "source": "carrier",
+    "weights": [
+      0.65,
+      0.2,
+      0.05,
+      0.1
+    ],
+    "gamma": 0.45,
+    "reg": 0.3,
+    "head_weight": 0.25,
+    "word": 0.5357142857142857,
+    "overall": 0.6116071428571429,
+    "person_word": 0.521875,
+    "person_all": 0.5984375,
+    "objective": 0.5601562499999999
+  },
+  {
+    "source": "subspace",
+    "weights": [
+      0.5,
+      0.15,
+      0.35
+    ],
+    "gamma": 0.45,
+    "reg": 0.3,
+    "head_weight": 0.5,
+    "word": 0.5321428571428571,
+    "overall": 0.6116071428571429,
+    "person_word": 0.5203125000000001,
+    "person_all": 0.5992187499999999,
+    "objective": 0.559765625
+  },
+  {
+    "source": "carrier",
+    "weights": [
+      0.65,
+      0.2,
+      0.05,
+      0.1
+    ],
+    "gamma": 0.4,
+    "reg": 0.08,
+    "head_weight": 0.25,
+    "word": 0.5339285714285714,
+    "overall": 0.6107142857142858,
+    "person_word": 0.5203125,
+    "person_all": 0.59765625,
+    "objective": 0.558984375
+  },
+  {
+    "source": "carrier",
+    "weights": [
+      0.25,
+      0.45,
+      0.2,
+      0.1
+    ],
+    "gamma": 0.45,
+    "reg": 0.3,
+    "head_weight": 0.25,
+    "word": 0.5339285714285714,
+    "overall": 0.6098214285714286,
+    "person_word": 0.5187499999999999,
+    "person_all": 0.59609375,
+    "objective": 0.557421875
+  },
+  {
+    "source": "carrier",
+    "weights": [
+      0.65,
+      0.2,
+      0.05,
+      0.1
+    ],
+    "gamma": 1.2,
+    "reg": 0.04,
+    "head_weight": 0.25,
+    "word": 0.5303571428571429,
+    "overall": 0.6089285714285714,
+    "person_word": 0.5171875,
+    "person_all": 0.59609375,
+    "objective": 0.556640625
+  },
+  {
+    "source": "carrier",
+    "weights": [
+      0.25,
+      0.45,
+      0.2,
+      0.1
+    ],
+    "gamma": 0.4,
+    "reg": 0.08,
+    "head_weight": 0.25,
+    "word": 0.5303571428571429,
+    "overall": 0.60625,
+    "person_word": 0.515625,
+    "person_all": 0.59296875,
+    "objective": 0.554296875
+  },
+  {
+    "source": "carrier",
+    "weights": [
+      0.25,
+      0.45,
+      0.2,
+      0.1
+    ],
+    "gamma": 1.2,
+    "reg": 0.04,
+    "head_weight": 0.25,
+    "word": 0.525,
+    "overall": 0.6053571428571428,
+    "person_word": 0.5109375,
+    "person_all": 0.5921875000000001,
+    "objective": 0.5515625000000001
+  },
+  {
+    "source": "subspace",
+    "weights": [
+      0.5,
+      0.15,
+      0.35
+    ],
+    "gamma": 1.2,
+    "reg": 0.04,
+    "head_weight": 0.5,
+    "word": 0.5232142857142857,
+    "overall": 0.6044642857142857,
+    "person_word": 0.5078125,
+    "person_all": 0.590625,
+    "objective": 0.54921875
+  },
+  {
+    "source": "subspace",
+    "weights": [
+      0.2,
+      0.1,
+      0.7
+    ],
+    "gamma": 0.4,
+    "reg": 0.08,
+    "head_weight": 0.5,
+    "word": 0.5232142857142857,
+    "overall": 0.60625,
+    "person_word": 0.5015625,
+    "person_all": 0.5890624999999999,
+    "objective": 0.5453125
+  },
+  {
+    "source": "subspace",
+    "weights": [
+      0.2,
+      0.1,
+      0.7
+    ],
+    "gamma": 1.2,
+    "reg": 0.04,
+    "head_weight": 0.5,
+    "word": 0.5142857142857142,
+    "overall": 0.6017857142857143,
+    "person_word": 0.4953125,
+    "person_all": 0.5859375,
+    "objective": 0.540625
+  },
+  {
+    "source": "carrier",
+    "weights": [
+      0.25,
+      0.45,
+      0.2,
+      0.1
+    ],
+    "gamma": 0.4,
+    "reg": 0.08,
+    "head_weight": 0.5,
+    "word": 0.49464285714285716,
+    "overall": 0.5892857142857143,
+    "person_word": 0.4859375,
+    "person_all": 0.57890625,
+    "objective": 0.532421875
+  },
+  {
+    "source": "carrier",
+    "weights": [
+      0.25,
+      0.45,
+      0.2,
+      0.1
+    ],
+    "gamma": 0.45,
+    "reg": 0.3,
+    "head_weight": 0.5,
+    "word": 0.4928571428571429,
+    "overall": 0.5910714285714286,
+    "person_word": 0.48125,
+    "person_all": 0.5796875,
+    "objective": 0.53046875
+  },
+  {
+    "source": "carrier",
+    "weights": [
+      0.65,
+      0.2,
+      0.05,
+      0.1
+    ],
+    "gamma": 0.4,
+    "reg": 0.08,
+    "head_weight": 0.5,
+    "word": 0.4928571428571429,
+    "overall": 0.5892857142857143,
+    "person_word": 0.48124999999999996,
+    "person_all": 0.57734375,
+    "objective": 0.529296875
+  },
+  {
+    "source": "subspace",
+    "weights": [
+      0.2,
+      0.1,
+      0.7
+    ],
+    "gamma": 0.45,
+    "reg": 0.3,
+    "head_weight": 0.75,
+    "word": 0.4982142857142857,
+    "overall": 0.5928571428571429,
+    "person_word": 0.4765625,
+    "person_all": 0.5757812499999999,
+    "objective": 0.526171875
+  },
+  {
+    "source": "carrier",
+    "weights": [
+      0.65,
+      0.2,
+      0.05,
+      0.1
+    ],
+    "gamma": 1.2,
+    "reg": 0.04,
+    "head_weight": 0.5,
+    "word": 0.4875,
+    "overall": 0.5848214285714286,
+    "person_word": 0.4765625,
+    "person_all": 0.5734375,
+    "objective": 0.525
+  },
+  {
+    "source": "subspace",
+    "weights": [
+      0.5,
+      0.15,
+      0.35
+    ],
+    "gamma": 0.45,
+    "reg": 0.3,
+    "head_weight": 0.75,
+    "word": 0.49642857142857144,
+    "overall": 0.5919642857142857,
+    "person_word": 0.475,
+    "person_all": 0.575,
+    "objective": 0.5249999999999999
+  },
+  {
+    "source": "carrier",
+    "weights": [
+      0.65,
+      0.2,
+      0.05,
+      0.1
+    ],
+    "gamma": 0.45,
+    "reg": 0.3,
+    "head_weight": 0.5,
+    "word": 0.48392857142857143,
+    "overall": 0.5866071428571429,
+    "person_word": 0.471875,
+    "person_all": 0.575,
+    "objective": 0.5234375
+  },
+  {
+    "source": "carrier",
+    "weights": [
+      0.25,
+      0.45,
+      0.2,
+      0.1
+    ],
+    "gamma": 1.2,
+    "reg": 0.04,
+    "head_weight": 0.5,
+    "word": 0.4785714285714286,
+    "overall": 0.5821428571428572,
+    "person_word": 0.471875,
+    "person_all": 0.57265625,
+    "objective": 0.522265625
+  },
+  {
+    "source": "subspace",
+    "weights": [
+      0.5,
+      0.15,
+      0.35
+    ],
+    "gamma": 1.2,
+    "reg": 0.04,
+    "head_weight": 0.75,
+    "word": 0.48928571428571427,
+    "overall": 0.5866071428571429,
+    "person_word": 0.46562499999999996,
+    "person_all": 0.5679687499999999,
+    "objective": 0.5167968749999999
+  },
+  {
+    "source": "subspace",
+    "weights": [
+      0.5,
+      0.15,
+      0.35
+    ],
+    "gamma": 0.4,
+    "reg": 0.08,
+    "head_weight": 0.75,
+    "word": 0.48928571428571427,
+    "overall": 0.5830357142857143,
+    "person_word": 0.465625,
+    "person_all": 0.56484375,
+    "objective": 0.515234375
+  },
+  {
+    "source": "subspace",
+    "weights": [
+      0.2,
+      0.1,
+      0.7
+    ],
+    "gamma": 0.4,
+    "reg": 0.08,
+    "head_weight": 0.75,
+    "word": 0.4875,
+    "overall": 0.58125,
+    "person_word": 0.46406250000000004,
+    "person_all": 0.56328125,
+    "objective": 0.513671875
+  },
+  {
+    "source": "subspace",
+    "weights": [
+      0.2,
+      0.1,
+      0.7
+    ],
+    "gamma": 1.2,
+    "reg": 0.04,
+    "head_weight": 0.75,
+    "word": 0.48392857142857143,
+    "overall": 0.5794642857142858,
+    "person_word": 0.4625,
+    "person_all": 0.56328125,
+    "objective": 0.512890625
+  },
+  {
+    "source": "carrier",
+    "weights": [
+      0.25,
+      0.45,
+      0.2,
+      0.1
+    ],
+    "gamma": 0.45,
+    "reg": 0.3,
+    "head_weight": 0.75,
+    "word": 0.4392857142857143,
+    "overall": 0.5633928571428571,
+    "person_word": 0.4296875,
+    "person_all": 0.553125,
+    "objective": 0.49140625
+  },
+  {
+    "source": "carrier",
+    "weights": [
+      0.25,
+      0.45,
+      0.2,
+      0.1
+    ],
+    "gamma": 0.4,
+    "reg": 0.08,
+    "head_weight": 0.75,
+    "word": 0.44107142857142856,
+    "overall": 0.5580357142857143,
+    "person_word": 0.4265625,
+    "person_all": 0.5453125,
+    "objective": 0.4859375
+  },
+  {
+    "source": "carrier",
+    "weights": [
+      0.65,
+      0.2,
+      0.05,
+      0.1
+    ],
+    "gamma": 1.2,
+    "reg": 0.04,
+    "head_weight": 0.75,
+    "word": 0.4357142857142857,
+    "overall": 0.5553571428571429,
+    "person_word": 0.42656249999999996,
+    "person_all": 0.5453125000000001,
+    "objective": 0.4859375
+  },
+  {
+    "source": "carrier",
+    "weights": [
+      0.65,
+      0.2,
+      0.05,
+      0.1
+    ],
+    "gamma": 0.45,
+    "reg": 0.3,
+    "head_weight": 0.75,
+    "word": 0.43214285714285716,
+    "overall": 0.5598214285714286,
+    "person_word": 0.41874999999999996,
+    "person_all": 0.54765625,
+    "objective": 0.48320312499999996
+  },
+  {
+    "source": "carrier",
+    "weights": [
+      0.65,
+      0.2,
+      0.05,
+      0.1
+    ],
+    "gamma": 0.4,
+    "reg": 0.08,
+    "head_weight": 0.75,
+    "word": 0.425,
+    "overall": 0.5508928571428572,
+    "person_word": 0.4140625,
+    "person_all": 0.5398437500000001,
+    "objective": 0.47695312500000003
+  },
+  {
+    "source": "carrier",
+    "weights": [
+      0.25,
+      0.45,
+      0.2,
+      0.1
+    ],
+    "gamma": 1.2,
+    "reg": 0.04,
+    "head_weight": 0.75,
+    "word": 0.41785714285714287,
+    "overall": 0.5482142857142858,
+    "person_word": 0.41093749999999996,
+    "person_all": 0.5390625,
+    "objective": 0.475
+  }
+]

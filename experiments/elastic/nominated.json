@@ -1,0 +1,85 @@
+{
+  "rule": "For each family, choose its strongest standalone development setting by speaker-balanced mean of word and overall accuracy, then pick the family with highest same criterion when mixing the predictions 25% with 75% incumbent on development. Runtime breaks ties.",
+  "nomination": {
+    "name": "shapelet",
+    "dev": "shapelet_dev.npz",
+    "model": "shapelet.joblib",
+    "module": "shapelet.py",
+    "fit_command": "run_shapelet.py fit",
+    "test": "shapelet_test.npz",
+    "alone": {
+      "objective": 0.474609375,
+      "overall": 0.5375,
+      "words": 0.43392857142857144,
+      "activities": 0.6410714285714286
+    },
+    "blend": {
+      "objective": 0.57734375,
+      "overall": 0.625,
+      "words": 0.5607142857142857,
+      "activities": 0.6892857142857143
+    }
+  },
+  "development_comparisons": [
+    {
+      "name": "dtw",
+      "dev": "dev.npz",
+      "model": "elastic.joblib",
+      "module": "elastic.py",
+      "fit_command": "run.py train",
+      "test": "test.npz",
+      "alone": {
+        "objective": 0.4765625,
+        "overall": 0.5232142857142857,
+        "words": 0.44821428571428573,
+        "activities": 0.5982142857142857
+      },
+      "blend": {
+        "objective": 0.574609375,
+        "overall": 0.6214285714285714,
+        "words": 0.5553571428571429,
+        "activities": 0.6875
+      }
+    },
+    {
+      "name": "shapelet",
+      "dev": "shapelet_dev.npz",
+      "model": "shapelet.joblib",
+      "module": "shapelet.py",
+      "fit_command": "run_shapelet.py fit",
+      "test": "shapelet_test.npz",
+      "alone": {
+        "objective": 0.474609375,
+        "overall": 0.5375,
+        "words": 0.43392857142857144,
+        "activities": 0.6410714285714286
+      },
+      "blend": {
+        "objective": 0.57734375,
+        "overall": 0.625,
+        "words": 0.5607142857142857,
+        "activities": 0.6892857142857143
+      }
+    },
+    {
+      "name": "barycenter",
+      "dev": "barycenter_dev.npz",
+      "model": "barycenter.joblib",
+      "module": "barycenter.py",
+      "fit_command": "run_barycenter.py fit",
+      "test": "barycenter_test.npz",
+      "alone": {
+        "objective": 0.5035156249999999,
+        "overall": 0.5741071428571428,
+        "words": 0.4607142857142857,
+        "activities": 0.6875
+      },
+      "blend": {
+        "objective": 0.56875,
+        "overall": 0.6232142857142857,
+        "words": 0.5428571428571428,
+        "activities": 0.7035714285714286
+      }
+    }
+  ]
+}

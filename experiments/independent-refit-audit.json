@@ -1,0 +1,12 @@
+{
+  "selected": {
+    "clips": 480,
+    "max_difference": 5.3416202905332e-08,
+    "top_labels_changed": 0
+  },
+  "previous": {
+    "clips": 480,
+    "max_difference": 2.4313094093564303e-08,
+    "top_labels_changed": 0
+  }
+}

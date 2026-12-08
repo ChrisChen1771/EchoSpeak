@@ -1,0 +1,27 @@
+{
+  "task": "Speaker-independent cued eight-label classification",
+  "labels": [
+    "BACK",
+    "BANANA",
+    "GO",
+    "STOP",
+    "REST",
+    "CHEWING",
+    "YAWNING",
+    "TALKING"
+  ],
+  "primary": "Mean of per-speaker exact-word recall and per-speaker overall accuracy, with each of the eight development speakers equally weighted",
+  "branches": [
+    "previous",
+    "margin",
+    "carrier",
+    "elastic",
+    "neural",
+    "pretrain",
+    "multiview"
+  ],
+  "selection": "Each new family nominates one configuration using only the four existing development folds. For the final blend, compare nonnegative weights in quarters, summing to one, plus the equal-weight mean of all families. Require pooled development word and overall counts at least as high as the incumbent. Break primary-score ties by pooled overall count, then by fewer components. Pick once before scoring test labels.",
+  "audit": "Compare pooled counts, eight person-level paired differences, leave-one-development-fold-out blend-selection sensitivity, old-test confusion counts and speaker differences. Score fixed predictions at top one across all eight outputs. Select an optional abstention threshold on development only using the previous 2 percent false word-output criteria for each of controls and excluded words.",
+  "test_status": "Three people repeatedly evaluated in earlier rounds. Fresh held-out people would be needed for an independent estimate.",
+  "amendment": "Before evaluating any new test outcomes, added a matched pretraining experiment and a shifted-view prediction experiment after initial development-only comparisons. All family choices use development only. Quarter-step blends and the equal-family blend remain eligible."
+}

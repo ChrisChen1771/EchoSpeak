@@ -1,0 +1,142 @@
+{
+  "previous": {
+    "by_class": {
+      "REST": {
+        "events": 1,
+        "windows": 912,
+        "takes": 8,
+        "observed_seconds": 114.4,
+        "effective_seconds": 90.4,
+        "events_per_minute": 0.663716814159292
+      },
+      "CHEWING": {
+        "events": 0,
+        "windows": 912,
+        "takes": 8,
+        "observed_seconds": 114.4,
+        "effective_seconds": 90.4,
+        "events_per_minute": 0.0
+      },
+      "TALKING": {
+        "events": 0,
+        "windows": 912,
+        "takes": 8,
+        "observed_seconds": 114.4,
+        "effective_seconds": 90.4,
+        "events_per_minute": 0.0
+      }
+    },
+    "events": [
+      {
+        "participant": "carl",
+        "session": "S2",
+        "take": "t004",
+        "label": "REST",
+        "session_seconds": 110.63266666666667,
+        "command": "BACK",
+        "confidence": 0.9611617190962494
+      }
+    ],
+    "skipped": [],
+    "overall": {
+      "events": 1,
+      "windows": 2736,
+      "takes": 24,
+      "observed_seconds": 343.20000000000005,
+      "effective_seconds": 271.2,
+      "events_per_minute": 0.22123893805309736
+    },
+    "hop_seconds": 0.1,
+    "window_seconds": 3.0,
+    "edge_trim_seconds": 0.35,
+    "gate": {
+      "threshold": 0.84,
+      "min_consecutive": 2,
+      "cooldown_seconds": 1.5
+    },
+    "denominator": "Per take, observed seconds exclude 0.35 s at each scheduled buzzer. Effective seconds span the first complete window end through the last scored window end. Cooldown and debounce count toward monitored time. Rates use effective seconds."
+  },
+  "selected": {
+    "by_class": {
+      "REST": {
+        "events": 1,
+        "windows": 912,
+        "takes": 8,
+        "observed_seconds": 114.4,
+        "effective_seconds": 90.4,
+        "events_per_minute": 0.663716814159292
+      },
+      "CHEWING": {
+        "events": 0,
+        "windows": 912,
+        "takes": 8,
+        "observed_seconds": 114.4,
+        "effective_seconds": 90.4,
+        "events_per_minute": 0.0
+      },
+      "TALKING": {
+        "events": 0,
+        "windows": 912,
+        "takes": 8,
+        "observed_seconds": 114.4,
+        "effective_seconds": 90.4,
+        "events_per_minute": 0.0
+      }
+    },
+    "events": [
+      {
+        "participant": "carl",
+        "session": "S2",
+        "take": "t004",
+        "label": "REST",
+        "session_seconds": 110.63266666666667,
+        "command": "BACK",
+        "confidence": 0.9507219878514344
+      }
+    ],
+    "skipped": [],
+    "overall": {
+      "events": 1,
+      "windows": 2736,
+      "takes": 24,
+      "observed_seconds": 343.20000000000005,
+      "effective_seconds": 271.2,
+      "events_per_minute": 0.22123893805309736
+    },
+    "hop_seconds": 0.1,
+    "window_seconds": 3.0,
+    "edge_trim_seconds": 0.35,
+    "gate": {
+      "threshold": 0.84,
+      "min_consecutive": 2,
+      "cooldown_seconds": 1.5
+    },
+    "denominator": "Per take, observed seconds exclude 0.35 s at each scheduled buzzer. Effective seconds span the first complete window end through the last scored window end. Cooldown and debounce count toward monitored time. Rates use effective seconds."
+  },
+  "participants": [
+    "carl",
+    "friendone",
+    "yang"
+  ],
+  "first_window_checks": {
+    "carl": {
+      "independent_view_count": 5,
+      "selected_max_abs": 2.6443604872805615e-05,
+      "previous_max_abs": 3.281008763589277e-05,
+      "five_view_vs_identity_max_abs": 0.030449702624054414
+    },
+    "friendone": {
+      "independent_view_count": 5,
+      "selected_max_abs": 6.410056745634329e-06,
+      "previous_max_abs": 1.6486332910251034e-05,
+      "five_view_vs_identity_max_abs": 0.05115434000353458
+    },
+    "yang": {
+      "independent_view_count": 5,
+      "selected_max_abs": 9.483919527930595e-06,
+      "previous_max_abs": 2.162470958144702e-05,
+      "five_view_vs_identity_max_abs": 0.005577651232718996
+    }
+  },
+  "matched_batches": 120
+}

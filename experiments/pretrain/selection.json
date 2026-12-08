@@ -1,0 +1,267 @@
+{
+  "selected": {
+    "name": "scratch18",
+    "members": [
+      "scratch18"
+    ],
+    "standalone": {
+      "word_correct": 291,
+      "overall_correct": 631,
+      "word_accuracy": 0.5196428571428572,
+      "accuracy": 0.5633928571428571,
+      "person_word": 0.5078125,
+      "person_overall": 0.54921875,
+      "objective": 0.528515625
+    },
+    "blend25": {
+      "word_correct": 329,
+      "overall_correct": 709,
+      "word_accuracy": 0.5875,
+      "accuracy": 0.6330357142857143,
+      "person_word": 0.5718750000000001,
+      "person_overall": 0.61796875,
+      "objective": 0.594921875
+    }
+  },
+  "development": [
+    {
+      "name": "scratch18",
+      "members": [
+        "scratch18"
+      ],
+      "standalone": {
+        "word_correct": 291,
+        "overall_correct": 631,
+        "word_accuracy": 0.5196428571428572,
+        "accuracy": 0.5633928571428571,
+        "person_word": 0.5078125,
+        "person_overall": 0.54921875,
+        "objective": 0.528515625
+      },
+      "blend25": {
+        "word_correct": 329,
+        "overall_correct": 709,
+        "word_accuracy": 0.5875,
+        "accuracy": 0.6330357142857143,
+        "person_word": 0.5718750000000001,
+        "person_overall": 0.61796875,
+        "objective": 0.594921875
+      }
+    },
+    {
+      "name": "mixed36",
+      "members": [
+        "pre36",
+        "scratch36"
+      ],
+      "standalone": {
+        "word_correct": 287,
+        "overall_correct": 643,
+        "word_accuracy": 0.5125,
+        "accuracy": 0.5741071428571428,
+        "person_word": 0.4984375,
+        "person_overall": 0.5601562499999999,
+        "objective": 0.529296875
+      },
+      "blend25": {
+        "word_correct": 326,
+        "overall_correct": 714,
+        "word_accuracy": 0.5821428571428572,
+        "accuracy": 0.6375,
+        "person_word": 0.5609375000000001,
+        "person_overall": 0.61875,
+        "objective": 0.58984375
+      }
+    },
+    {
+      "name": "scratch36",
+      "members": [
+        "scratch36"
+      ],
+      "standalone": {
+        "word_correct": 298,
+        "overall_correct": 644,
+        "word_accuracy": 0.5321428571428571,
+        "accuracy": 0.575,
+        "person_word": 0.5140625,
+        "person_overall": 0.5578125,
+        "objective": 0.5359375
+      },
+      "blend25": {
+        "word_correct": 325,
+        "overall_correct": 707,
+        "word_accuracy": 0.5803571428571429,
+        "accuracy": 0.63125,
+        "person_word": 0.5609375,
+        "person_overall": 0.6125,
+        "objective": 0.58671875
+      }
+    },
+    {
+      "name": "pre18",
+      "members": [
+        "pre18"
+      ],
+      "standalone": {
+        "word_correct": 288,
+        "overall_correct": 642,
+        "word_accuracy": 0.5142857142857142,
+        "accuracy": 0.5732142857142857,
+        "person_word": 0.49374999999999997,
+        "person_overall": 0.5570312500000001,
+        "objective": 0.525390625
+      },
+      "blend25": {
+        "word_correct": 321,
+        "overall_correct": 702,
+        "word_accuracy": 0.5732142857142857,
+        "accuracy": 0.6267857142857143,
+        "person_word": 0.553125,
+        "person_overall": 0.6078125000000001,
+        "objective": 0.5804687500000001
+      }
+    },
+    {
+      "name": "pre36",
+      "members": [
+        "pre36"
+      ],
+      "standalone": {
+        "word_correct": 295,
+        "overall_correct": 651,
+        "word_accuracy": 0.5267857142857143,
+        "accuracy": 0.58125,
+        "person_word": 0.50625,
+        "person_overall": 0.565625,
+        "objective": 0.5359375
+      },
+      "blend25": {
+        "word_correct": 317,
+        "overall_correct": 707,
+        "word_accuracy": 0.5660714285714286,
+        "accuracy": 0.63125,
+        "person_word": 0.5453125,
+        "person_overall": 0.6125,
+        "objective": 0.57890625
+      }
+    },
+    {
+      "name": "pre_snapshots",
+      "members": [
+        "pre18",
+        "pre36"
+      ],
+      "standalone": {
+        "word_correct": 289,
+        "overall_correct": 651,
+        "word_accuracy": 0.5160714285714286,
+        "accuracy": 0.58125,
+        "person_word": 0.4953125,
+        "person_overall": 0.5640625,
+        "objective": 0.5296875
+      },
+      "blend25": {
+        "word_correct": 317,
+        "overall_correct": 702,
+        "word_accuracy": 0.5660714285714286,
+        "accuracy": 0.6267857142857143,
+        "person_word": 0.5453125000000001,
+        "person_overall": 0.6078125000000001,
+        "objective": 0.5765625000000001
+      }
+    }
+  ],
+  "folds": [
+    {
+      "fold": 0,
+      "pretrain_and_finetune_clips": 800,
+      "train_speakers": [
+        "chris",
+        "claire",
+        "fiona",
+        "harry",
+        "jacob",
+        "jerry"
+      ],
+      "validation_speakers": [
+        "richard",
+        "yixuan"
+      ],
+      "masked_loss": {
+        "1": 0.40615916848182676,
+        "18": 0.2115587240457535,
+        "36": 0.18908863484859467,
+        "72": 0.17847215056419372
+      }
+    },
+    {
+      "fold": 1,
+      "pretrain_and_finetune_clips": 800,
+      "train_speakers": [
+        "chris",
+        "claire",
+        "fiona",
+        "harry",
+        "richard",
+        "yixuan"
+      ],
+      "validation_speakers": [
+        "jacob",
+        "jerry"
+      ],
+      "masked_loss": {
+        "1": 0.40069741010665894,
+        "18": 0.20898399174213408,
+        "36": 0.18829032599925996,
+        "72": 0.17884804010391236
+      }
+    },
+    {
+      "fold": 2,
+      "pretrain_and_finetune_clips": 960,
+      "train_speakers": [
+        "chris",
+        "claire",
+        "jacob",
+        "jerry",
+        "richard",
+        "yixuan"
+      ],
+      "validation_speakers": [
+        "fiona",
+        "harry"
+      ],
+      "masked_loss": {
+        "1": 0.40360206067562104,
+        "18": 0.21073436588048935,
+        "36": 0.1923947423696518,
+        "72": 0.1832871064543724
+      }
+    },
+    {
+      "fold": 3,
+      "pretrain_and_finetune_clips": 800,
+      "train_speakers": [
+        "fiona",
+        "harry",
+        "jacob",
+        "jerry",
+        "richard",
+        "yixuan"
+      ],
+      "validation_speakers": [
+        "chris",
+        "claire"
+      ],
+      "masked_loss": {
+        "1": 0.4034955739974976,
+        "18": 0.216229909658432,
+        "36": 0.19506216704845428,
+        "72": 0.18524077355861665
+      }
+    }
+  ],
+  "pretrain_epochs": 72,
+  "fine_tune_epochs": 36,
+  "seed": 87391
+}
